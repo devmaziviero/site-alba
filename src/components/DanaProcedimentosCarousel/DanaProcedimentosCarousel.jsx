@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import "./danaProcedimentosCarousel.css";
 
 export default function DanaProcedimentosCarousel({ items = [] }) {
@@ -18,13 +18,35 @@ export default function DanaProcedimentosCarousel({ items = [] }) {
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [transitionDirection, setTransitionDirection] = useState("next");
+  const [showSecondaryCard, setShowSecondaryCard] = useState(() => {
+    if (typeof window === "undefined") {
+      return false;
+    }
+
+    return window.matchMedia("(min-width: 1536px)").matches;
+  });
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(min-width: 1536px)");
+
+    const syncSecondaryCard = () => {
+      setShowSecondaryCard(mediaQuery.matches);
+    };
+
+    syncSecondaryCard();
+    mediaQuery.addEventListener("change", syncSecondaryCard);
+
+    return () => {
+      mediaQuery.removeEventListener("change", syncSecondaryCard);
+    };
+  }, []);
 
   if (!normalizedItems.length) {
     return null;
   }
 
   const currentItem = normalizedItems[currentIndex];
-  const nextItem = normalizedItems.length > 1
+  const nextItem = showSecondaryCard && normalizedItems.length > 1
     ? normalizedItems[(currentIndex + 1) % normalizedItems.length]
     : null;
 

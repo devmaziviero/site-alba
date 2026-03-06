@@ -163,6 +163,76 @@
   color: #173425;
 }
 
+@media (max-width: 560px) {
+  .clinicaSunImg {
+    width: 140px;
+    margin-top: -118px;
+    margin-left: 30px;
+  }
+
+  .clinicaIntroSection {
+    padding: 28px 22px 0;
+  }
+
+  .clinicaIntroTitle {
+    width: 100%;
+    font-size: clamp(40px, 11vw, 52px);
+    line-height: 1.04;
+  }
+
+  .clinicaIntroText {
+    margin-top: 28px;
+    font-size: clamp(20px, 5.2vw, 24px);
+    line-height: 1.52;
+  }
+
+  .clinicaOutlineBtn {
+    width: 100%;
+    font-size: clamp(17px, 4.5vw, 20px);
+    gap: 12px;
+    padding: 0 12px;
+  }
+
+  .clinicaCorpoSection {
+    min-height: 700px;
+  }
+
+  .clinicaCorpoHeader {
+    gap: 8px;
+    padding-top: 30px;
+  }
+
+  .clinicaCorpoIcon {
+    width: 36px;
+  }
+
+  .clinicaCorpoTitle {
+    margin-top: 4px;
+    font-size: clamp(26px, 7.8vw, 40px);
+    line-height: 1;
+  }
+}
+
+@media (max-width: 430px) {
+  .clinicaSunImg {
+    width: 116px;
+    margin-top: -104px;
+    margin-left: 20px;
+  }
+
+  .clinicaIntroSection {
+    padding: 22px 16px 0;
+  }
+
+  .clinicaIntroTitle {
+    font-size: clamp(34px, 10.6vw, 42px);
+  }
+
+  .clinicaIntroText {
+    font-size: clamp(18px, 4.9vw, 21px);
+  }
+}
+
 @media (min-width: 1786px) {
 
   .clinicaHeroImg {

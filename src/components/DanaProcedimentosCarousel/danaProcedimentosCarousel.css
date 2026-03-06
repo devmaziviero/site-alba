@@ -176,6 +176,67 @@
   border-color: #506c60;
 }
 
+@media (max-width: 560px) {
+  .danaProcedimentosCard {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .danaProcedimentosImage {
+    order: 1;
+    width: 100%;
+    height: clamp(240px, 72vw, 360px);
+    margin-left: 0;
+  }
+
+  .danaProcedimentosBody {
+    order: 2;
+    padding: 28px 16px 24px;
+  }
+
+  .danaProcedimentosCardTitle {
+    font-size: clamp(24px, 7.2vw, 30px);
+    line-height: 1.14;
+  }
+
+  .danaProcedimentosSubtitle {
+    margin-top: 14px;
+    font-size: 17px;
+    line-height: 1.32;
+  }
+
+  .danaProcedimentosDescription {
+    margin-top: 30px;
+    font-size: clamp(16px, 4.8vw, 20px);
+    line-height: 1.48;
+  }
+
+  .danaProcedimentosBtn {
+    margin-top: 30px;
+    height: 40px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 430px) {
+  .danaProcedimentosBody {
+    padding: 24px 12px 20px;
+  }
+
+  .danaProcedimentosCardTitle {
+    font-size: clamp(22px, 6.8vw, 27px);
+  }
+
+  .danaProcedimentosSubtitle {
+    margin-top: 12px;
+    font-size: 15px;
+  }
+
+  .danaProcedimentosDescription {
+    margin-top: 24px;
+  }
+}
+
 @keyframes danaProcedimentosFadeSlide {
   from {
     opacity: 0.82;

@@ -343,6 +343,24 @@
 }
 
 @media (max-width: 560px) {
+  .luaneProcedimentosIntro {
+    min-height: 168px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    align-items: center;
+  }
+
+  .luaneProcedimentosLogo {
+    width: 150px;
+    left: -90px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .luaneProcedimentosTitle {
+    margin: 0 0 0 48px;
+  }
+
   .luaneDepoimentoText {
     font-size: 17px;
   }
@@ -362,6 +380,16 @@
   .luaneInstagramPhone {
     margin-left: auto;
     margin-right: auto;
+  }
+}
+
+@media (max-width: 430px) {
+  .luaneProcedimentosTitle {
+    margin-left: 40px;
+  }
+
+  .luaneProcedimentosLogo {
+    top: 50%;
   }
 }
 

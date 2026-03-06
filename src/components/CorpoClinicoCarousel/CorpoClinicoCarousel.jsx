@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import "./corpoClinicoCarousel.css";
 
 const imageModules = import.meta.glob("../../assets/carrosel-clinica/*.{png,jpg,jpeg,webp,avif}", {
@@ -46,6 +46,28 @@ export default function CorpoClinicoCarousel({ specialists = specialistsFromAsse
   );
 
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [showSecondaryCard, setShowSecondaryCard] = useState(() => {
+    if (typeof window === "undefined") {
+      return false;
+    }
+
+    return window.matchMedia("(min-width: 1786px)").matches;
+  });
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(min-width: 1786px)");
+
+    const syncSecondaryCardVisibility = () => {
+      setShowSecondaryCard(mediaQuery.matches);
+    };
+
+    syncSecondaryCardVisibility();
+    mediaQuery.addEventListener("change", syncSecondaryCardVisibility);
+
+    return () => {
+      mediaQuery.removeEventListener("change", syncSecondaryCardVisibility);
+    };
+  }, []);
 
   function showPrev() {
     if (items.length <= 1) return;
@@ -62,8 +84,9 @@ export default function CorpoClinicoCarousel({ specialists = specialistsFromAsse
   }
 
   const visibleItems = [items[currentIndex]];
+  const animationClass = currentIndex % 2 === 0 ? "corpoClinicoCardsWrap--a" : "corpoClinicoCardsWrap--b";
 
-  if (items.length > 1) {
+  if (showSecondaryCard && items.length > 1) {
     visibleItems.push(items[(currentIndex + 1) % items.length]);
   }
 
@@ -80,18 +103,20 @@ export default function CorpoClinicoCarousel({ specialists = specialistsFromAsse
         </button>
       )}
 
-      <div key={currentIndex} className="corpoClinicoCardsWrap">
+      <div className={`corpoClinicoCardsWrap ${animationClass}`}>
         {visibleItems.map((item, index) => (
           <a
             key={`${item.name}-${index}`}
             className={`corpoClinicoCard corpoClinicoCardLink ${index === 1 ? "corpoClinicoCard--secondary" : ""}`}
             href={item.href || "#"}
           >
-            <img
-              src={item.image}
-              alt={item.name}
-              className="corpoClinicoImage"
-            />
+            <div className="corpoClinicoImageFrame">
+              <img
+                src={item.image}
+                alt={item.name}
+                className="corpoClinicoImage"
+              />
+            </div>
 
             <div className="corpoClinicoName">{item.name}</div>
           </a>

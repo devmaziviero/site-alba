@@ -131,6 +131,84 @@
   display: none;
 }
 
+@media (max-width: 560px) {
+  .contatoTopBar {
+    height: 100px;
+  }
+
+  .contatoContent {
+    padding: 30px 20px 28px;
+  }
+
+  .contatoTitleSvg {
+    width: 100%;
+    margin-bottom: 14px;
+  }
+
+  .contatoTitle {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .contatoSun {
+    width: 90px;
+    margin-bottom: 2px;
+  }
+
+  .contatoInput,
+  .contatoTextarea {
+    padding: 16px 12px;
+    font-size: 17px;
+  }
+
+  .contatoInput::placeholder,
+  .contatoTextarea::placeholder {
+    font-size: 17px;
+  }
+
+  .contatoTextarea {
+    min-height: 120px;
+  }
+
+  .contatoSubmit {
+    height: 52px;
+    font-size: 16px;
+    gap: 10px;
+  }
+
+  .contatoSubmit span {
+    transform: scale(1.25);
+  }
+}
+
+@media (max-width: 430px) {
+  .contatoTopBar {
+    height: 88px;
+  }
+
+  .contatoContent {
+    padding: 22px 14px 22px;
+  }
+
+  .contatoTitle {
+    font-size: 26px;
+  }
+
+  .contatoSun {
+    width: 78px;
+  }
+
+  .contatoInput,
+  .contatoTextarea {
+    font-size: 16px;
+  }
+
+  .contatoInput::placeholder,
+  .contatoTextarea::placeholder {
+    font-size: 16px;
+  }
+}
+
 @media (min-width: 1786px) {
   .contatoTopBar {
     height: 168px;

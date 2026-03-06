@@ -368,6 +368,178 @@
   display: none;
 }
 
+@media (max-width: 560px) {
+  .danaeTopBar {
+    height: 72px;
+  }
+
+  .danaeHero {
+    height: 120px;
+    padding-left: 8px;
+  }
+
+  .danaeHeroLogo {
+    width: min(280px, 84%);
+  }
+
+  .danaeTextSection {
+    padding: 18px 16px;
+  }
+
+  .danaeTextContent p,
+  .danaTratamentoContent,
+  .danaPerguntaText {
+    font-size: clamp(17px, 4.8vw, 20px);
+    line-height: 1.42;
+  }
+
+  .danaeSpecialtiesTitle {
+    font-size: clamp(22px, 6.2vw, 28px);
+    margin-left: 16px;
+  }
+
+  .danaeSpecialties {
+    height: auto;
+    min-height: 110px;
+    padding: 14px 14px 14px 16px;
+    gap: 8px;
+  }
+
+  .danaeSpecialtyItem {
+    font-size: clamp(16px, 4.6vw, 20px);
+  }
+
+  .danaeSpecialtyIcon {
+    width: 22px;
+  }
+
+  .danaePhotoSection {
+    padding: 30px 12px;
+    gap: 28px;
+  }
+
+  .danaeOutlineBtn {
+    width: 100%;
+    max-width: 320px;
+    font-size: 16px;
+    gap: 10px;
+    padding: 0 12px;
+  }
+
+  .danaTratamentoContent {
+    margin-top: -28px;
+    padding: 0 16px;
+  }
+
+  .danaPerguntaBox {
+    margin: 16px 0;
+    height: auto;
+    min-height: 120px;
+    padding: 14px 16px;
+    font-size: clamp(18px, 5vw, 22px);
+    border-radius: 14px;
+  }
+
+  .danaPerguntaBox p {
+    width: 100%;
+  }
+
+  .danaProcedimentosIntro {
+    min-height: 168px;
+    padding: 18px 14px 18px 18px;
+    align-items: center;
+  }
+
+  .danaProcedimentosLogo {
+    width: 150px;
+    left: -84px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .danaProcedimentosTitle {
+    margin: 0 0 0 44px;
+    font-size: clamp(30px, 8vw, 40px);
+  }
+
+  .danaFormSection {
+    min-height: 360px;
+    padding: 16px 10px 26px;
+  }
+
+  .danaFormIcon {
+    width: 132px;
+    left: -86px;
+    top: 30px;
+  }
+
+  .danaFormContent {
+    padding: 0 8px 0 20px;
+  }
+
+  .danaFormTitle {
+    font-size: clamp(22px, 7vw, 30px);
+    line-height: 1.3;
+  }
+
+  .danaFormSubtitle {
+    width: 100%;
+    font-size: clamp(16px, 4.7vw, 20px);
+    line-height: 1.4;
+  }
+
+  .danaSunLogo {
+    width: 170px;
+  }
+}
+
+@media (max-width: 430px) {
+  .danaeTopBar {
+    height: 64px;
+  }
+
+  .danaeHero {
+    height: 110px;
+  }
+
+  .danaeHeroLogo {
+    width: min(250px, 82%);
+  }
+
+  .danaeTextSection {
+    padding: 14px 12px;
+  }
+
+  .danaeSpecialtiesTitle {
+    margin-left: 12px;
+  }
+
+  .danaeSpecialties {
+    padding-left: 12px;
+  }
+
+  .danaeOutlineBtn {
+    height: 42px;
+    font-size: 15px;
+  }
+
+  .danaTratamentoContent {
+    padding: 0 12px;
+  }
+
+  .danaFormContent {
+    padding: 0 4px 0 14px;
+  }
+
+  .danaProcedimentosTitle {
+    margin-left: 36px;
+  }
+
+  .danaProcedimentosLogo {
+    top: 50%;
+  }
+}
+
 @media (min-width: 1786px) {
   .danaeHero {
     height: 180px;
