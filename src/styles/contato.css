@@ -1,0 +1,254 @@
+.contatoPage {
+  background: #ffffff;
+}
+
+.contatoTopBar {
+  height: 132px;
+  background: #e5e3db;
+}
+
+/* Conteúdo */
+.contatoContent {
+  padding: 66px 48px 48px;
+}
+
+.contatoDesktopGrid {
+  display: block;
+
+}
+
+.contatoLeftColumn {
+  min-width: 0;
+}
+
+.contatoTitleSvg {
+    width: 80%;
+    height: auto;
+    margin-bottom: 22px;
+}
+
+.contatoTitleWrap {
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  margin-bottom: 22px;
+}
+
+.contatoSun {
+  width: 120px;
+  height: auto;
+  margin-bottom: 6px;
+  flex-shrink: 0;
+}
+
+.contatoTitle {
+  margin: 0;
+  font-size: 36px;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  color: #173425;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-family: 'Avenir LT Std', system-ui, sans-serif;
+}
+
+/* Inputs */
+.contatoForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contatoInput,
+.contatoTextarea {
+  width: 100%;
+  background: #F9F9F9;
+  border: 1px solid rgba(192, 156, 93, 0.7);
+  border-radius: 6px;
+  padding: 24px 14px;
+  font-size: 20px;
+  color: #766341;
+  outline: none;
+  font-family: 'Avenir LT Std', system-ui, sans-serif;
+}
+
+.contatoInput::placeholder,
+.contatoTextarea::placeholder {
+  color: #766341;
+  font-family: 'Avenir LT Std', system-ui, sans-serif;
+  font-size: 20px;
+}
+
+.contatoTextarea {
+  resize: none;
+  min-height: 150px;
+}
+
+/* Botão */
+.contatoSubmit {
+  margin-top: 8px;
+  height: 56px;
+  border: 0;
+  border-radius: 8px;
+  background: #173425;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-family: 'Avenir LT Std', system-ui, sans-serif;
+}
+
+.contatoSubmit span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 30px;
+  transform: scale(1.7);
+}
+
+.contatoInstaWrap {
+  display: flex;
+  width: 100%;
+}
+
+.contatoInstaWrap picture {
+  display: block;
+  width: 100%;
+}
+
+.contatoInstaSvg {
+    width: 100%;
+    height: auto;
+  display: block;
+}
+
+.contatoDesktopInfo {
+  display: none;
+}
+
+@media (min-width: 1786px) {
+  .contatoTopBar {
+    height: 168px;
+  }
+
+  .contatoPage .header {
+    padding: 24px 56px;
+  }
+
+  .contatoContent {
+    padding: 34px 56px 54px;
+  }
+
+  .contatoDesktopGrid {
+    max-width: 1560px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 312px;
+    align-items: start;
+    margin-top: 150px;
+  }
+
+  .contatoTitleWrap {
+    margin-bottom: 24px;
+  }
+
+  .contatoTitleSvg {
+    width: min(100%, 960px);
+    margin-bottom: 0;
+  }
+
+  .contatoForm {
+    max-width: 640px;
+    gap: 20px;
+  }
+
+  .contatoInput,
+  .contatoTextarea {
+    padding: 15px 14px;
+    font-size: 18px;
+    border-radius: 4px;
+  }
+
+  .contatoInput::placeholder,
+  .contatoTextarea::placeholder {
+    font-size: 18px;
+  }
+
+  .contatoTextarea {
+    min-height: 98px;
+  }
+
+  .contatoSubmit {
+    margin-top: 2px;
+    width: 100%;
+    height: 62px;
+    padding: 0 24px;
+    border-radius: 4px;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    gap: 10px;
+  }
+
+  .contatoSubmit span {
+    transform: scale(1.2);
+  }
+
+  .contatoDesktopInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 56px;
+    padding-top: 100px;
+    max-width: 520px;
+  }
+
+  .contatoInfoGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .contatoInfoLabel {
+    margin: 0;
+    color: #c09c5d;
+    font-family: "Avenir LT Std", system-ui, sans-serif;
+    font-size: 23px;
+    font-weight: 100;
+    letter-spacing: 0.15em;
+  }
+
+  .contatoInfoText {
+    margin: 0;
+    color: #173425;
+    font-family: "Avenir LT Std", system-ui, sans-serif;
+    font-size: 33px;
+    line-height: 1.18;
+    max-width: 500px;
+  }
+
+  .contatoInfoSocials {
+    display: flex;
+    align-items: center;
+    gap: 46px;
+  }
+
+  .contatoInfoSocials img {
+    width: 68px;
+    height: 68px;
+    display: block;
+  }
+
+  .contatoInstaWrap {
+    justify-content: center;
+  }
+
+  .contatoInstaSvg {
+    width: 100%;
+  }
+}

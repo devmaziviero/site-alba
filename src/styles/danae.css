@@ -1,0 +1,1027 @@
+.danaeTopBar {
+  height: 88px;
+  background: #C09C5D;
+}
+
+.danaeHero {
+  position: relative;
+  height: 140px;
+  background: #173425;
+  overflow: hidden;
+  align-items: center;
+  display: flex;
+  padding-left: 10px;
+}
+
+/* Estampa (zoom + centro) */
+.danaeHeroBg {
+  position: absolute;
+  inset: 0;
+
+  background-repeat: no-repeat;
+  background-position: 50% 40%;
+  background-size: 110%;
+  opacity: 0.8;
+
+  pointer-events: none;
+}
+
+/* Logo da doutora por cima */
+.danaeHeroLogo {
+  position: relative;
+  z-index: 1;
+
+  width: 320px;
+  max-width: 88%;
+  height: auto;
+
+  display: block;
+}
+
+.danaeTextSection {
+  background: #ffffff;
+  padding: 30px;
+}
+
+.danaeIntroLayout {
+  background: #ffffff;
+}
+
+.danaeIntroLeft {
+  width: 100%;
+}
+
+.danaeTextContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.danaeTextContent p {
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #766341;
+  font-weight: 350;
+  margin: 10px 0px;
+}
+
+/* Destaques */
+.danaeTextContent strong {
+  font-weight: 1000;
+  color: #62553a;
+}
+
+/* Título */
+.danaeSpecialtiesTitle {
+  margin-top: 28px;
+  margin-bottom: 12px;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 26px;
+  font-weight: 750;
+  color: #173425;
+  margin-left: 30px;
+}
+
+/* Bloco verde */
+.danaeSpecialties {
+  background: #173425;
+  padding: 18px 16px 18px 30px;
+  display: flex;
+  flex-direction: column;
+  height: 130px;
+  justify-content: space-around;
+}
+
+/* Item */
+.danaeSpecialtyItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+/* Ícone */
+.danaeSpecialtyIcon {
+  width: 28px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.danaePhotoSection {
+  background: #ffffff;
+  padding: 50px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Foto */
+.danaePhoto {
+  width: 100%;
+  max-width: 440px;
+  border-radius: 22px;
+  display: block;
+  transform: scaleX(-1);
+  transform-origin: center;
+  box-shadow: 0 14px 28px rgba(0,0,0,0.12);
+}
+
+/* Botao outline dourado */
+.danaeOutlineBtn {
+  width: 100%;
+  max-width: 340px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  border: 1px solid rgba(192, 156, 93, 0.9);
+  color: #173425;
+  background: transparent;
+  text-decoration: none;
+  border-radius: 2px;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 19px;
+  font-weight: 350;
+}
+
+.danaeOutlineBtnDesktop {
+  display: none;
+}
+
+.danaeOutlineBtnMobile {
+  display: flex;
+}
+
+.danaeOutlineArrow {
+  margin-top: 2px;
+  stroke: #173425;
+  stroke-width: 0.7;
+  fill: none;
+  transition: transform 180ms ease;
+  transform: scale(1.1);
+}
+
+.danaTratamentoSection {
+  background: #ffffff;
+}
+
+/* SVG ocupa toda a largura */
+.danaTratamentoVisual {
+  width: 100%;
+  margin: 0 auto;
+  display: block;
+}
+
+.danaTratamentoContent {
+  width: 100%;
+  margin: -50px auto 0;
+  display: flex;
+  flex-direction: column;
+  color: #766341;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 20px;
+  font-weight: 350;
+  line-height: 1.4;
+  padding: 0px 40px;
+}
+
+
+.danaTratamentoContent p {
+    margin: 10px 0px 20px 0px;
+}
+
+/* Caixa verde da pergunta */
+.danaPerguntaBox {
+  background: #506C60;
+  color: #ffffff;
+  padding: 20px 20px 20px 40px;
+  border-radius: 18px;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.5;
+  max-width: 100%;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  margin: 20px 0px 20px -60px;
+}
+
+.danaPerguntaBox p {
+    width: 90%;
+    margin: 0;
+    text-align: initial;
+}
+
+/* Texto explicativo */
+.danaPerguntaText {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  color: #766341;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 20px;
+  font-weight: 350;
+  line-height: 1.4;
+}
+
+.danaPerguntaText strong {
+  font-weight: 1000;
+  color: #52452e;
+}
+
+.danaProcedimentosIntro {
+  position: relative;
+  --dana-procedimentos-bg-opacity: 0.15;
+  background-color: #ffffff;
+  overflow: hidden;
+  padding: 20px 20px 26px 52px;
+  min-height: 160px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.danaProcedimentosIntro::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../assets/fundo-menu.png");
+  background-repeat: no-repeat;
+  background-size: 160%;
+  background-position: 50% 90%;
+  opacity: var(--dana-procedimentos-bg-opacity);
+  z-index: 0;
+}
+
+.danaProcedimentosLogo {
+  position: absolute;
+  left: -110px;
+  top: 30px;
+  width: 190px;
+  height: auto;
+  opacity: 0.6;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.danaProcedimentosTitle {
+  margin: 50px 0px 50px 20px;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 46px;
+  font-weight: 600;
+  line-height: 1.08;
+  color: #173425;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+/* Section do formulário */
+.danaFormSection {
+  position: relative;
+  min-height: 420px;
+  padding: 24px 20px 48px;
+  overflow: hidden;
+}
+
+.danaFormSection::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../assets/fundo-form-dana.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 5%;
+  opacity: 0.45;
+  z-index: 0;
+}
+
+
+/* Ícone ondulado à esquerda (apenas 20% visível) */
+.danaFormIcon {
+  position: absolute;
+  left: -120px;
+  top: 35px;
+  width: 190px;
+  height: auto;
+  opacity: 0.7;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Conteúdo central */
+.danaFormContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0px 20px 0px 45px;
+  position: relative;
+  z-index: 1;
+
+}
+
+/* Título */
+.danaFormTitle {
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 1.5;
+  color: #173425;
+  text-transform: uppercase;
+  margin: 0;
+  margin-top: 15px;
+}
+
+/* Subtítulo */
+.danaFormSubtitle {
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 20px;
+  font-weight: 350;
+  line-height: 1.5;
+  color: #173425;
+  width: 70%;
+}
+
+.danaSunWrap {
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding:  0px 12px;
+}
+
+.danaSunLogo {
+  width: 220px;
+  height: auto;
+  display: block;
+}
+
+.danaTratamentosDesktopSection {
+  display: none;
+}
+
+.danaQuedaDesktopSection {
+  display: none;
+}
+
+@media (min-width: 1786px) {
+  .danaeHero {
+    height: 180px;
+    padding-left: 42px;
+  }
+
+  .danaeHeroBg {
+    background-size: 85%;
+  }
+
+  .danaeHeroLogo {
+    width: 460px;
+    max-width: 100%;
+  }
+
+  .danaeIntroLayout {
+    width: min(1280px, 100% - 96px);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(380px, 44%);
+    gap: 32px;
+    align-items: start;
+    padding: 48px 0 34px;
+  }
+
+  .danaeIntroLeft {
+    padding-right: 6px;
+  }
+
+  .danaeTextSection {
+    padding: 0;
+  }
+
+  .danaeTextContent {
+    width: 100%;
+    margin: 0;
+    gap: 6px;
+  }
+
+  .danaeTextContent p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0 0 12px;
+  }
+
+  .danaeSpecialtiesTitle {
+    width: 100%;
+    margin: 10px 0 14px;
+    font-size: 36px;
+  }
+
+  .danaeSpecialties {
+    width: 100%;
+    margin: 0;
+    min-height: 120px;
+    height: auto;
+    padding: 18px 20px;
+    gap: 14px;
+    border-radius: 0;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .danaeSpecialtyItem {
+    font-size: 36px;
+    gap: 10px;
+  }
+
+  .danaeSpecialtyIcon {
+    width: 26px;
+  }
+
+  .danaePhotoSection {
+    padding: 0;
+    gap: 0;
+    margin-top: -78px;
+    align-items: flex-end;
+  }
+
+  .danaePhoto {
+    width: min(560px, 100%);
+    max-width: 560px;
+    border-radius: 16px;
+  }
+
+  .danaeOutlineBtn {
+    max-width: 350px;
+    height: 44px;
+    font-size: 32px;
+    gap: 12px;
+    margin-top: 24px;
+    justify-content: space-between;
+    padding: 0 18px;
+  }
+
+  .danaeOutlineBtnDesktop {
+    display: inline-flex;
+  }
+
+  .danaeOutlineBtnMobile {
+    display: none;
+  }
+
+  .danaProcedimentosIntro {
+    min-height: 220px;
+    padding: 28px 0;
+  }
+
+  .danaProcedimentosIntro::before {
+    background-size: 120%;
+    background-position: 50% 80%;
+  }
+
+  .danaProcedimentosLogo {
+    left: max(24px, calc(50% - 650px));
+    top: 44px;
+    width: 220px;
+  }
+
+  .danaProcedimentosTitle {
+    width: min(1120px, 100% - 96px);
+    margin: 55px auto 0;
+    font-size: 64px;
+    line-height: 1.05;
+    padding-left: 56px;
+  }
+
+  .danaFormSection {
+    min-height: 560px;
+    padding: 56px 0 74px;
+  }
+
+  .danaFormSection::before {
+    background-position: 50% 12%;
+  }
+
+  .danaFormIcon {
+    left: max(18px, calc(50% - 650px));
+    top: 56px;
+    width: 230px;
+  }
+
+  .danaFormContent {
+    width: min(1120px, 100% - 96px);
+    margin: 0 auto;
+    padding: 0 0 0 54px;
+  }
+
+  .danaFormTitle {
+    max-width: 960px;
+    font-size: 44px;
+    line-height: 1.3;
+  }
+
+  .danaFormSubtitle {
+    width: min(780px, 100%);
+    font-size: 26px;
+  }
+
+  .danaFormSection .formCarousel {
+    margin-top: 26px;
+  }
+
+  .danaFormSection .formCarouselItem {
+    padding: 0 84px;
+  }
+
+  .danaFormSection .formCard {
+    max-width: 940px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 24px 32px;
+  }
+
+  .danaFormSection .formQuestion {
+    font-size: 30px;
+    margin-bottom: 24px;
+  }
+
+  .danaFormSection .formOption {
+    font-size: 24px;
+  }
+
+  .danaFormSection .formOption input {
+    width: 20px;
+    height: 20px;
+  }
+
+  .danaFormSection .formSubmitBtn {
+    max-width: 370px;
+    font-size: 16px;
+    margin-top: 30px;
+  }
+
+  .danaSunWrap {
+    padding: 20px 12px 8px;
+  }
+
+  .danaSunLogo {
+    width: 280px;
+  }
+}
+
+@media (min-width: 1786px) {
+  .danaSunWrap {
+    display: none;
+  }
+
+  .danaTratamentosDesktopSection {
+    display: block;
+    background: #ffffff;
+    padding: 68px 42px 36px;
+  }
+
+  .danaTratamentosDesktopInner {
+    width: min(1120px, 100% - 96px);
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .danaTratamentosDesktopTitle {
+    margin: 0;
+    color: #173425;
+    font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 58px;
+    font-weight: 600;
+    line-height: 1.05;
+  }
+
+  .danaTratamentosDesktopSignature {
+    margin: 8px 0 28px;
+    color: #171717;
+    font-family: "Cherolina", cursive;
+    font-size: 96px;
+    font-weight: 400;
+    line-height: 1;
+  }
+
+  .danaTratamentosDesktopText {
+    margin: 0 auto 8px;
+    max-width: 1120px;
+    color: #4f3616;
+    font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 20px;
+    font-weight: 350;
+    line-height: 1.46;
+  }
+
+  .danaTratamentosDesktopSun {
+    width: 140px;
+    height: auto;
+    display: block;
+    margin: 52px auto 0;
+  }
+
+  .danaQuedaDesktopSection {
+    display: block;
+    background: #ffffff;
+    padding: 24px 0 44px;
+    overflow: visible;
+  }
+
+  .danaQuedaDesktopInner {
+    --dana-queda-image-size: 430px;
+    --dana-queda-image-half: 215px;
+    --dana-queda-green-width: clamp(700px, 70vw, 1280px);
+    width: 100%;
+    margin: 0;
+    padding: 56px 44px 44px 88px;
+    min-height: calc(var(--dana-queda-image-size) + 96px);
+    display: block;
+    overflow: visible;
+    position: relative;
+  }
+
+  .danaQuedaDesktopInner::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: var(--dana-queda-green-width);
+    background: #506c60;
+    border-radius: 0 20px 20px 0;
+    z-index: 0;
+  }
+
+  .danaQuedaDesktopContent {
+    max-width: min(860px, calc(var(--dana-queda-green-width) - 90px));
+    position: relative;
+    z-index: 1;
+  }
+
+  .danaQuedaDesktopTitle {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 50px;
+    font-weight: 500;
+    line-height: 1.16;
+    max-width: 790px;
+  }
+
+  .danaQuedaDesktopText {
+    margin: 30px 0 0;
+    color: rgba(255, 255, 255, 0.7);
+    font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 24px;
+    font-weight: 350;
+    line-height: 1.58;
+    max-width: 860px;
+  }
+
+  .danaQuedaDesktopText strong {
+    color: rgba(255, 255, 255, 0.78);
+    font-weight: 750;
+  }
+
+  .danaQuedaDesktopImage {
+    width: var(--dana-queda-image-size);
+    height: var(--dana-queda-image-size);
+    border-radius: 22px;
+    object-fit: cover;
+    object-position: center;
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+    margin-right: 0;
+    position: absolute;
+    left: calc(var(--dana-queda-green-width) - var(--dana-queda-image-half));
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+  }
+
+  .danaProcedimentosDesktopBg {
+    position: relative;
+    overflow: hidden;
+    background-color: #ffffff;
+  }
+
+  .danaProcedimentosDesktopBg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../assets/fundo-menu.png");
+    background-repeat: no-repeat;
+    background-size: 160%;
+    background-position: 50% 90%;
+    opacity: 0.15;
+    z-index: 0;
+  }
+
+  .danaProcedimentosDesktopBg > .danaProcedimentosIntro,
+  .danaProcedimentosDesktopBg > .danaProcedimentosSection {
+    position: relative;
+    z-index: 1;
+  }
+
+  .danaProcedimentosDesktopBg > .danaProcedimentosIntro {
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    min-height: 280px;
+    padding: 34px 0 48px;
+  }
+
+  .danaProcedimentosDesktopBg > .danaProcedimentosIntro::before {
+    display: none;
+  }
+
+  .danaProcedimentosDesktopBg > .danaProcedimentosIntro .danaProcedimentosLogo {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 250px;
+    opacity: 0.65;
+    flex-shrink: 0;
+  }
+
+  .danaProcedimentosDesktopBg > .danaProcedimentosIntro .danaProcedimentosTitle {
+    margin: 0;
+    width: auto;
+    padding-left: 0;
+  }
+
+  .danaeTopBar {
+    height: 180px;
+  }
+
+  .danaeIntroLayout {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding-left: 42px;
+    padding-right: 42px;
+  }
+
+  .danaeSpecialtiesTitle {
+    margin: 22px 0 20px;
+    font-size: 46px;
+    font-weight: 500;
+    color: #4F3616;
+    line-height: 1.08;
+  }
+
+  .danaeSpecialties {
+    background: transparent;
+    padding: 0;
+    min-height: 0;
+    gap: 18px;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  .danaeSpecialtyItem {
+    color: #506C60;
+    font-size: 24px;
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+
+  .danaeSpecialtyIcon {
+    width: 36px;
+  }
+
+  .danaeOutlineBtn {
+    max-width: 520px;
+    height: 58px;
+    padding: 0 18px;
+    margin-top: 26px;
+    font-size: 20px;
+    white-space: nowrap;
+    justify-content: space-between;
+  }
+
+  .danaFormSection {
+    min-height: 650px;
+    padding: 58px 0 86px;
+  }
+
+  .danaFormSection::before {
+    background-position: 50% 14%;
+  }
+
+  .danaFormIcon {
+    left: -156px;
+    top: 24px;
+    width: 360px;
+    opacity: 0.72;
+  }
+
+  .danaFormContent {
+    width: min(1380px, 100% - 40px);
+    padding: 0 0 0 68px;
+  }
+
+  .danaFormTitle {
+    max-width: 1260px;
+    font-size: 48px;
+    line-height: 1.18;
+    font-weight: 400;
+    text-align: left;
+  }
+
+  .danaFormSubtitle {
+    width: min(1240px, 100%);
+    font-size: 34px;
+    line-height: 1.3;
+    margin-top: 10px;
+    text-align: left;
+  }
+
+  .danaFormSection .formCarousel {
+    margin-top: 30px;
+  }
+
+  .danaFormSection .formCarouselItem {
+    padding: 0 10px;
+  }
+
+  .danaFormSection .formCard {
+    width: 100%;
+    max-width: 1320px;
+    padding: 32px 42px;
+    border-radius: 16px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .danaFormSection .formQuestion {
+    font-size: 34px;
+    margin-bottom: 28px;
+  }
+
+  .danaFormSection .formOption {
+    font-size: 26px;
+  }
+
+  .danaFormSection .formOption input {
+    width: 22px;
+    height: 22px;
+  }
+
+  .danaFormSection .formNav {
+    left: -32px;
+    right: -32px;
+    padding: 0;
+  }
+}
+
+@media (min-width: 1786px) {
+  .danaTratamentosDesktopSection {
+    padding-top: 80px;
+  }
+
+  .danaTratamentosDesktopTitle {
+    font-size: 68px;
+  }
+
+  .danaTratamentosDesktopSignature {
+    font-size: 102px;
+    margin-top: 2px;
+  }
+
+  .danaTratamentosDesktopText {
+    font-size: 21px;
+  }
+
+  .danaTratamentosDesktopSun {
+    width: 250px;
+    margin-top: 58px;
+  }
+
+  .danaQuedaDesktopSection {
+    padding-bottom: 58px;
+  }
+
+  .danaQuedaDesktopInner {
+    --dana-queda-image-size: 460px;
+    --dana-queda-image-half: 230px;
+    --dana-queda-green-width: clamp(760px, 70vw, 1400px);
+    width: 100%;
+    padding: 58px 44px 50px 90px;
+    min-height: calc(var(--dana-queda-image-size) + 108px);
+  }
+
+  .danaQuedaDesktopInner::before {
+    width: var(--dana-queda-green-width);
+  }
+
+  .danaQuedaDesktopTitle {
+    font-size: 51px;
+  }
+
+  .danaQuedaDesktopText {
+    font-size: 25px;
+    line-height: 1.6;
+    max-width: 920px;
+  }
+
+  .danaQuedaDesktopImage {
+    width: var(--dana-queda-image-size);
+    height: var(--dana-queda-image-size);
+  }
+
+  .danaeHero {
+    height: 350px;
+    padding-left: 60px;
+  }
+
+  .danaeHeroBg {
+    background-size: 120%;
+  }
+  .danaeHeroLogo {
+    width: 520px;
+  }
+
+  .danaeIntroLayout {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(430px, 47%);
+    gap: 44px;
+    padding-top: 56px;
+    padding-left: 106px;
+    padding-right: 60px;
+  }
+
+  .danaeTextContent p {
+    font-size: 20px;
+  }
+
+  .danaeSpecialtiesTitle {
+    font-size: 27px;
+  }
+
+  .danaeSpecialtyItem {
+    font-size: 26px;
+  }
+
+  .danaePhotoSection {
+    margin-top: -92px;
+    margin-left: 80px;
+    gap: 0px;
+    align-items: flex-start;
+  }
+
+  .danaePhoto {
+    max-width: 620px;
+  }
+
+  .danaeOutlineBtn {
+    max-width: 480px;
+    font-size: 32px;
+  }
+
+  .danaProcedimentosTitle {
+    font-size: 72px;
+  }
+
+  .danaFormTitle {
+    max-width: 1320px;
+    font-size: 54px;
+  }
+
+  .danaFormIcon {
+    left: -178px;
+    top: 12px;
+    width: 400px;
+  }
+
+  .danaFormSubtitle {
+    width: min(1280px, 100%);
+    font-size: 36px;
+    line-height: 1.28;
+  }
+
+  .danaFormSection .formCard {
+    max-width: 1380px;
+  }
+
+  .danaFormSection .formNav {
+    left: -42px;
+    right: -42px;
+  }
+
+  .danaFormSection .formQuestion {
+    font-size: 33px;
+  }
+
+  .danaeSpecial {
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+  }
+
+}

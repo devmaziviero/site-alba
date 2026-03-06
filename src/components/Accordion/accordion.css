@@ -1,0 +1,138 @@
+.albaAccordion {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.accItem {
+  border-radius: 18px;
+  background: #D7C098; /* base do seu tom bege */
+  overflow: hidden;
+}
+
+.accHeader {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 44px 1fr 20px;
+  align-items: center;
+  
+  gap: 12px;
+
+  padding: 16px 16px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+}
+
+
+.accIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  
+}
+
+.accTitle {
+  font-family: "Avenir LT Std", system-ui, sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #674A16;
+}
+
+.accChevron {
+  font-size: 18px;
+  color: #685433;
+  transition: transform 180ms ease;
+  justify-self: end;
+}
+
+.accChevron.rot {
+  transform: rotate(180deg);
+}
+
+/* animação simples de abre/fecha */
+.accBody {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 220ms ease;
+}
+
+.accItem.open .accBody {
+  max-height: 260px; /* suficiente pros seus textos */
+}
+
+.accBodyInner {
+  padding: 0 16px 18px 72px; /* alinha com título/ícone */
+  font-family: "Avenir LT Std", system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #685433;
+}
+
+@media (min-width: 1786px) {
+  .albaAccordion--desktopCards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(320px, 520px));
+    justify-content: center;
+    justify-items: center;
+    gap: 28px;
+  }
+
+  .albaAccordion--desktopCards .accItem {
+    position: relative;
+    border-radius: 24px;
+    padding: 78px 26px 40px;
+    background: #D7C098;
+    min-height: 640px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    overflow: visible;
+  }
+
+  .albaAccordion--desktopCards .accHeader {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    gap: 18px;
+    padding: 34px 0 0;
+    cursor: default;
+  }
+
+  .albaAccordion--desktopCards .accIcon {
+    width: 132px;
+    height: 132px;
+    border-radius: 24px;
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translate(-50%, -50%);
+    margin: 0;
+  }
+
+  .albaAccordion--desktopCards .accTitle {
+    font-size: clamp(40px, 2.2vw, 48px);
+    line-height: 1.1;
+    font-weight: 600;
+  }
+
+  .albaAccordion--desktopCards .accChevron {
+    display: none;
+  }
+
+  .albaAccordion--desktopCards .accBody {
+    max-height: none;
+    overflow: visible;
+    flex: 0;
+  }
+
+  .albaAccordion--desktopCards .accBodyInner {
+    padding: 44px 10px 0;
+    text-align: center;
+    font-size: clamp(22px, 1.4vw, 30px);
+    line-height: 1.56;
+    overflow-wrap: break-word;
+  }
+}

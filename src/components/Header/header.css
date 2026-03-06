@@ -1,0 +1,148 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 56px;
+  padding: 0 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: transparent;
+  z-index: 10;
+  padding: 46px 20px;
+}
+
+.headerCta {
+  display: none;
+}
+
+/* Botão Menu */
+.menuBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  background: none;
+  border: 0;
+  padding: 8px;
+
+  color: #173425aa; /* verde claro */
+}
+
+.header--branco .menuBtn {
+  color: #ffffff;
+}
+
+.header--gold .menuBtn {
+  color: rgba(103, 74, 22, 1);
+}
+
+.menuText {
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+/* Ícone hamburger */
+.menuIcon {
+  width: 20px;
+  height: 14px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menuIcon span {
+  height: 1px;
+  background: currentColor;
+  border-radius: 2px;
+}
+
+/* Linha superior */
+.menuIcon span:nth-child(1) {
+  width: 100%;
+}
+
+/* Linha do meio (menor e alinhada do fim para o centro) */
+.menuIcon span:nth-child(2) {
+  width: 70%;
+  align-self: flex-end;
+}
+
+/* Linha inferior */
+.menuIcon span:nth-child(3) {
+  width: 100%;
+}
+
+/* Logo */
+.logoImg {
+  height: 60px; /* ajuste fino conforme o Figma */
+  width: auto;
+}
+
+@media (min-width: 1786px) {
+  .header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 38px 56px;
+    height: auto;
+  }
+
+  .menuBtn {
+    justify-self: start;
+    padding: 0;
+    gap: 14px;
+  }
+
+  .menuIcon {
+    width: 26px;
+    height: 18px;
+  }
+
+  .menuText {
+    font-size: 28px;
+    font-weight: 500;
+  }
+
+  .logoImg {
+    justify-self: center;
+    height: 108px;
+  }
+
+  .headerCta {
+    justify-self: end;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #173425;
+    text-decoration: none;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1;
+  }
+
+  .header--branco .headerCta {
+    color: #ffffff;
+  }
+
+  .header--verde .headerCta {
+    color: #173425;
+  }
+
+  .header--gold .headerCta {
+    color: rgba(103, 74, 22, 1);
+  }
+
+  .headerCtaArrow {
+    font-size: 38px;
+    line-height: 1;
+  }
+}

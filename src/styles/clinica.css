@@ -1,0 +1,271 @@
+.clinicaPage {
+  background: #ffffff;
+}
+
+.clinicaHero {
+  width: 100%;
+  overflow: hidden;
+}
+
+.clinicaHeroImg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.clinicaSunImg {
+  display: block;
+  width: 180px;
+  height: auto;
+  margin-top: -148px;
+  margin-left: 54px;
+}
+
+.clinicaIntroSection {
+  padding: 16px 50px 0;
+}
+
+.clinicaIntroTitle {
+  margin: 0;
+  color: #6e562f;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 60px;
+  font-weight: 400;
+  line-height: 1.08;
+  width: 60%;
+}
+
+.clinicaIntroText {
+  margin: 40px 0 0;
+  color: #766341;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 25px;
+  font-weight: 100;
+  line-height: 1.6;
+}
+
+.clinicaIntroParagraph {
+  margin: 0;
+}
+
+.clinicaIntroText strong {
+  color: #5e4b2d;
+  font-weight: 750;
+}
+
+.clinicaExperienceGrid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 34px;
+}
+
+.clinicaExperienceMain,
+.clinicaExperienceSmall {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.clinicaExperienceMain {
+  aspect-ratio: 1 / 1;
+  object-position: center center;
+}
+
+.clinicaExperienceSide {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.clinicaExperienceSmall {
+  aspect-ratio: 16 / 10;
+  object-position: center center;
+}
+
+.clinicaOutlineBtn {
+  width: calc(100% - 10px);
+  height: 54px;
+  margin-top: 38px;
+  margin-bottom: 32px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  border: 1px solid rgba(192, 156, 93, 0.9);
+  color: #173425;
+  background: transparent;
+  text-decoration: none;
+  border-radius: 2px;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 22px;
+  font-weight: 350;
+}
+
+.clinicaOutlineArrow {
+  margin-top: 2px;
+  stroke: #173425;
+  stroke-width: 0.7;
+  fill: none;
+  transition: transform 180ms ease;
+  transform: scale(1.1);
+}
+
+.clinicaCorpoSection {
+  position: relative;
+  min-height: 760px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.clinicaCorpoSection::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../assets/fundo-tratamentos.png");
+  background-repeat: no-repeat;
+  background-size: 150%;
+  background-position: 48% 66%;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.clinicaCorpoSection > * {
+  position: relative;
+  z-index: 1;
+}
+
+.clinicaCorpoHeader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding-top: 46px;
+}
+
+.clinicaCorpoIcon {
+  width: 56px;
+  height: auto;
+}
+
+.clinicaCorpoTitle {
+  margin: 10px 0 0;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 600;
+  font-size: 58px;
+  line-height: 26px;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  color: #173425;
+}
+
+@media (min-width: 1786px) {
+
+  .clinicaHeroImg {
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+  }
+
+  .clinicaSunImg {
+    width: 170px;
+    margin-top: -120px;
+    margin-left: 12px;
+  }
+
+  .clinicaIntroSection {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0px;
+  }
+
+  .clinicaIntroTitle {
+    width: auto;
+    max-width: 600px;
+    font-size: clamp(56px, 4.3vw, 100px);
+  }
+
+  .clinicaIntroText {
+    max-width: 1440px;
+    margin-top: 78px;
+    font-size: clamp(22px, 1.7vw, 40px);
+    line-height: 1.85;
+  }
+
+  .clinicaExperienceGrid {
+    max-width: 1400px;
+    margin-top: 28px;
+    gap: 32px;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 0.95fr);
+    align-items: stretch;
+  }
+
+  .clinicaExperienceMain,
+  .clinicaExperienceSmall {
+    border-radius: 22px;
+  }
+
+  .clinicaExperienceMain {
+    aspect-ratio: 1 / 0.86;
+  }
+
+  .clinicaExperienceSide {
+    gap: 22px;
+  }
+
+  .clinicaExperienceSmall {
+    aspect-ratio: 16 / 10;
+    height: 100%;
+    min-height: 0;
+  }
+
+  .clinicaOutlineBtn {
+    width: fit-content;
+    min-width: 440px;
+    margin: 0 auto;
+    padding: 30px;
+    margin-top: 70px;
+    margin-bottom: 70px;
+    font-size: 38px;
+  }
+
+  .clinicaCorpoSection {
+    min-height: 860px;
+  }
+
+  .clinicaCorpoSection::before {
+    background-size: cover;
+    background-position: center 58%;
+  }
+
+  .clinicaCorpoHeader {
+    gap: 14px;
+    padding-top: 58px;
+  }
+
+  .clinicaCorpoIcon {
+    width: 84px;
+  }
+
+  .clinicaCorpoTitle {
+    margin-top: 6px;
+    font-size: clamp(64px, 4.1vw, 84px);
+    line-height: 0.95;
+  }
+}
+
+@media (min-width: 1786px) {
+  /* .clinicaHero {
+    height: clamp(20px, 30vw, 960px);
+  } */
+
+  .clinicaSunImg {
+    width: 260px;
+    margin-top: -350px;
+    margin-left: 300px;
+  }
+}

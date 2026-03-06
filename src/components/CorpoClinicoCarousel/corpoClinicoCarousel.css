@@ -1,0 +1,153 @@
+.corpoClinicoCarousel {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 46px auto 0;
+  padding: 0 34px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.corpoClinicoCardsWrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  animation: corpoClinicoFadeSlide 260ms ease;
+}
+
+.corpoClinicoCard {
+  width: 100%;
+  max-width: 560px;
+}
+
+.corpoClinicoCard--secondary {
+  display: none;
+}
+
+.corpoClinicoCardLink {
+  display: block;
+  text-decoration: none;
+}
+
+.corpoClinicoImage {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 22px;
+  display: block;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+}
+
+.corpoClinicoName {
+  margin-top: 32px;
+  margin-bottom: 54px;
+  width: 100%;
+  min-height: 70px;
+  border: 1px solid rgba(192, 156, 93, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  color: #173425;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.corpoClinicoNav {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  width: auto;
+  height: auto;
+  border: none;
+  background: transparent;
+  color: #506c60;
+  font-size: 64px;
+  line-height: 1;
+  font-weight: 300;
+  cursor: pointer;
+  padding: 0;
+}
+
+.corpoClinicoNav--left {
+  left: 12px;
+}
+
+.corpoClinicoNav--right {
+  right: 12px;
+}
+
+@keyframes corpoClinicoFadeSlide {
+  from {
+    opacity: 0.82;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .corpoClinicoCardsWrap {
+    animation: none;
+  }
+}
+
+@media (max-width: 1785px) {
+  .corpoClinicoCardsWrap {
+    display: flex;
+    grid-template-columns: none;
+    gap: 0;
+  }
+
+  .corpoClinicoCard--secondary {
+    display: none;
+  }
+}
+
+@media (min-width: 1786px) {
+  .corpoClinicoCarousel {
+    max-width: 1420px;
+    padding: 0 120px;
+  }
+
+  .corpoClinicoCardsWrap {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 122px;
+    align-items: start;
+    width: min(100%, 1120px);
+  }
+
+  .corpoClinicoCard {
+    max-width: none;
+  }
+
+  .corpoClinicoCard--secondary {
+    display: block;
+  }
+
+  .corpoClinicoName {
+    margin-top: 20px;
+    margin-bottom: 40px;
+    min-height: 48px;
+    font-size: clamp(28px, 2.1vw, 40px);
+  }
+
+  .corpoClinicoNav {
+    top: 42%;
+    font-size: 72px;
+  }
+
+  .corpoClinicoNav--left {
+    left: calc(50% - 620px);
+  }
+
+  .corpoClinicoNav--right {
+    right: calc(50% - 620px);
+  }
+}

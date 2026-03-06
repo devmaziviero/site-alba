@@ -1,0 +1,77 @@
+.carousel {
+  width: 100%;
+}
+
+.carouselTrack {
+  display: flex;
+  gap: 16px;
+
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+
+  padding: 6px 4px 1px;
+  scrollbar-width: none;
+}
+.carouselTrack::-webkit-scrollbar {
+  height: 0px;
+}
+
+.carouselItem {
+  flex: 0 0 calc(100% - 8px);
+  scroll-snap-align: start;
+  box-sizing: border-box;
+  min-height: 360px;
+}
+
+.carouselItem > * {
+  width: 100%;
+  height: 100%;
+}
+
+/* Botões embaixo (simples e confiáveis) */
+.carouselControls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.carouselBtn {
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px; /* quadrado elegante */
+  border: 1px solid rgba(23, 52, 37, 0.18);
+
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+
+  color: #173425; /* verde escuro da marca */
+
+  cursor: pointer;
+
+  transition:
+    background 160ms ease,
+    box-shadow 160ms ease,
+    transform 120ms ease;
+}
+
+.carouselBtn:hover {
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+  transform: translateY(-1px);
+}
+
+.carouselBtn:active {
+  transform: scale(0.96);
+  box-shadow: none;
+}
+

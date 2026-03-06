@@ -1,0 +1,272 @@
+.menuOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: #173425; /* verde escuro */
+}
+
+.menuBg {
+  position: absolute;
+  inset: 0;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 180%;
+
+   pointer-events: none;
+
+  opacity: 0.15;
+}
+
+.menuContent {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: space-between;
+}
+
+/* Header */
+.menuHeader {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.menuLogo {
+  height: 46px;
+}
+
+.closeBtn {
+  position: absolute;
+  right: 10px;
+  top: 0;
+
+  background: none;
+  border: 0;
+
+  color: #C09C5D;
+  font-size: 45px;
+}
+
+.menuNav {
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.menuNav a:hover {
+   cursor: pointer;
+}
+
+.menuLink {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 30px;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.menuLink.active {
+  color: #C09C5D;
+}
+
+.menuLink.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: #C09C5D;
+}
+
+.menuNav a:hover {
+  color: #C09C5D;
+}
+
+.menuLink.highlight {
+  color: #C09C5D;
+}
+
+/* Footer */
+.menuFooter {
+  display: grid;
+  gap: 54px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.menuLabel {
+  display: block;
+  font-size: 15px;
+  letter-spacing: 0.14em;
+  font-weight: 200;
+  color: #b3b3b3;
+  margin-bottom: 6px;
+}
+
+.menuInfo p {
+  font-size: 18px;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.4;
+}
+
+.menuSocial .socialIcons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.menuSocial a {
+  color: #C09C5D;
+  font-size: 18px;
+}
+
+.menuContact {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    text-align: justify;
+}
+
+
+@media (min-width: 1786px) {
+  .menuBg {
+    background-size: 120%;
+    opacity: 0.18;
+  }
+
+  .menuContent {
+    position: relative;
+    justify-content: flex-start;
+    padding: 24px 72px 48px;
+  }
+
+  .menuHeader {
+    margin-top: 0;
+  }
+
+  .menuLogo {
+    height: 82px;
+  }
+
+  .closeBtn {
+    right: 22px;
+    top: -6px;
+    font-size: 52px;
+    line-height: 1;
+  }
+
+  .menuNav {
+    position: absolute;
+    left: 82px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: auto;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .menuLink {
+    font-size: 48px;
+    margin-bottom: 0;
+    line-height: 1.15;
+  }
+
+  .menuFooter {
+    margin-bottom: 0;
+    display: block;
+    text-align: left;
+  }
+
+  .menuContact {
+    position: absolute;
+    right: 100px;
+    top: 50%;
+    transform: translateY(-42%);
+    width: 340px;
+    display: grid;
+    gap: 36px;
+    justify-content: start;
+    text-align: left;
+  }
+
+  .menuLabel {
+    margin-bottom: 8px;
+    font-size: 34px;
+    letter-spacing: 0.08em;
+  }
+
+  .menuInfo p {
+    font-size: 37px;
+    line-height: 1.35;
+  }
+
+  .menuSocial {
+    position: absolute;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+
+  .menuSocial .socialIcons {
+    gap: 22px;
+  }
+
+  .socialIcons img {
+    width: 52px;
+  }
+}
+
+@media (min-width: 1786px) {
+  .menuContent {
+    padding: 30px 86px 54px;
+  }
+
+  .menuLogo {
+    height: 94px;
+  }
+
+  .menuNav {
+    left: 86px;
+    gap: 14px;
+  }
+
+  .menuLink {
+    font-size: 42px;
+  }
+
+  .menuLabel {
+    font-size: 20px;
+  }
+
+  .menuInfo p {
+    font-size: 25px;
+  }
+
+  .menuContact {
+    right: 110px;
+    width: 390px;
+  }
+
+  .socialIcons img {
+    width: 46px;
+  }
+}
+.socialIcons img {
+    width: 30px;
+}
+
+a,
+button,
+.socialIcons img {
+  cursor: pointer;
+}

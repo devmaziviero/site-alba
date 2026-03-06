@@ -1,0 +1,385 @@
+.danaProcedimentosSection {
+  position: relative;
+  overflow: hidden;
+  --dana-procedimentos-bg-opacity: 0.15;
+  background-color: #ffffff;
+  width: 100%;
+}
+
+.danaProcedimentosSection::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../../assets/fundo-menu.png");
+  background-repeat: no-repeat;
+  background-size: 160%;
+  background-position: 50% 90%;
+  opacity: var(--dana-procedimentos-bg-opacity);
+  z-index: 0;
+}
+
+.danaProcedimentosViewport,
+.danaProcedimentosControls,
+.danaProcedimentosIndicators {
+  position: relative;
+  z-index: 1;
+}
+
+.danaProcedimentosViewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.danaProcedimentosCardsWrap {
+  width: 100%;
+  animation: danaProcedimentosFadeSlide 260ms ease;
+}
+
+.danaProcedimentosCard {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.danaProcedimentosCard--secondary {
+  display: none;
+}
+
+.danaProcedimentosImage {
+  width: 110%;
+  height: 450px;
+  object-fit: cover;
+  object-position: 50% 23%;
+  display: block;
+  margin-left: -10px;
+}
+
+.danaProcedimentosBody {
+  padding: 30px 24px 28px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.danaProcedimentosContent {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.danaProcedimentosCardTitle {
+  margin: 0;
+  color: #d7c39e;
+  text-align: center;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.danaProcedimentosSubtitle {
+  margin: 8px 0 0;
+  color: #d7c39e;
+  text-align: center;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.danaProcedimentosDescription {
+  margin: 28px 0 0;
+  color: rgba(255, 255, 255, 0.72);
+  text-align: center;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 22px;
+  font-weight: 350;
+  line-height: 1.45;
+}
+
+.danaProcedimentosBtn {
+  margin-top: 30px;
+  min-width: 120px;
+  height: 44px;
+  padding: 0 20px;
+  border: 1px solid rgba(192, 156, 93, 0.9);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #ffffff;
+  font-family: "Avenir LT Std", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 24px;
+  font-weight: 350;
+}
+
+.danaProcedimentosControls {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.danaProcedimentosControlBtn {
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 4px;
+  background: #173425;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 160ms ease, opacity 160ms ease;
+}
+
+.danaProcedimentosControlBtn:hover {
+  transform: translateY(-1px);
+}
+
+.danaProcedimentosControlBtn:active {
+  transform: scale(0.98);
+}
+
+.danaProcedimentosIndicators {
+  margin-top: 12px;
+  margin-bottom: 2px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.danaProcedimentosDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(80, 108, 96, 0.7);
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 140ms ease, background-color 140ms ease, border-color 140ms ease;
+}
+
+.danaProcedimentosDot:hover {
+  transform: scale(1.08);
+}
+
+.danaProcedimentosDot.isActive {
+  background: #506c60;
+  border-color: #506c60;
+}
+
+@keyframes danaProcedimentosFadeSlide {
+  from {
+    opacity: 0.82;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes danaProcedimentosSlideInNext {
+  from {
+    opacity: 0.88;
+    transform: translateX(38px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes danaProcedimentosSlideInPrev {
+  from {
+    opacity: 0.88;
+    transform: translateX(-38px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .danaProcedimentosCardsWrap {
+    animation: none;
+  }
+
+  .danaProcedimentosControlBtn,
+  .danaProcedimentosDot {
+    transition: none;
+  }
+}
+
+@media (min-width: 1536px) {
+  .danaProcedimentosSection {
+    background-color: transparent;
+    --dana-procedimentos-bg-opacity: 0;
+    padding: 0 0 78px;
+  }
+
+  .danaProcedimentosSection::before {
+    display: none;
+  }
+
+  .danaProcedimentosViewport {
+    width: 100%;
+    margin: 0;
+    overflow: visible;
+  }
+
+  .danaProcedimentosCardsWrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 40px;
+    align-items: stretch;
+    animation-duration: 360ms;
+    animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+
+  .danaProcedimentosCardsWrap--next {
+    animation-name: danaProcedimentosSlideInNext;
+  }
+
+  .danaProcedimentosCardsWrap--prev {
+    animation-name: danaProcedimentosSlideInPrev;
+  }
+
+  .danaProcedimentosCard {
+    flex-direction: row;
+    align-items: stretch;
+    min-height: 580px;
+    overflow: visible;
+  }
+
+  .danaProcedimentosBody {
+    flex: 1 1 auto;
+    max-width: 72%;
+    min-height: 580px;
+    border-radius: 0 12px 12px 0;
+    padding: 76px 72px 76px 72px;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  .danaProcedimentosContent {
+    align-items: flex-start;
+    max-width: min(980px, calc(100% - 210px));
+  }
+
+  .danaProcedimentosCardTitle {
+    text-align: left;
+    font-size: 44px;
+  }
+
+  .danaProcedimentosSubtitle {
+    text-align: left;
+    font-size: 18px;
+    margin-top: 10px;
+    line-height: 1.3;
+  }
+
+  .danaProcedimentosDescription {
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.68;
+    margin-top: 34px;
+    max-width: 100%;
+  }
+
+  .danaProcedimentosBtn {
+    margin-top: 26px;
+    min-width: 146px;
+    height: 38px;
+    font-size: 20px;
+    align-self: flex-end;
+  }
+
+  .danaProcedimentosImage {
+    width: 390px;
+    height: 390px;
+    margin-left: -220px;
+    border-radius: 18px;
+    overflow: hidden;
+    clip-path: inset(0 round 18px);
+    box-shadow: 0 16px 26px rgba(0, 0, 0, 0.12);
+    object-position: 50% 20%;
+    transform: scale(1.03);
+    transform-origin: center;
+    backface-visibility: hidden;
+    flex-shrink: 0;
+    align-self: center;
+  }
+
+  .danaProcedimentosCard--secondary {
+    display: flex;
+    min-height: 440px;
+  }
+
+  .danaProcedimentosCard--secondary .danaProcedimentosImage {
+    display: none;
+  }
+
+  .danaProcedimentosCard--secondary .danaProcedimentosBody {
+    max-width: 100%;
+    width: 100%;
+    border-radius: 0;
+    padding: 44px 30px 34px;
+  }
+
+  .danaProcedimentosCard--secondary .danaProcedimentosContent {
+    max-width: 100%;
+  }
+
+  .danaProcedimentosCard--secondary .danaProcedimentosCardTitle {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .danaProcedimentosCard--secondary .danaProcedimentosSubtitle {
+    font-size: 12px;
+    margin-top: 6px;
+  }
+
+  .danaProcedimentosCard--secondary .danaProcedimentosDescription {
+    font-size: 14px;
+    line-height: 1.5;
+    display: -webkit-box;
+    line-clamp: 10;
+    -webkit-line-clamp: 10;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .danaProcedimentosCard--secondary .danaProcedimentosBtn {
+    margin-top: 20px;
+    font-size: 16px;
+    min-width: 120px;
+    align-self: flex-start;
+  }
+
+  .danaProcedimentosControls {
+    margin-top: 64px;
+    gap: 22px;
+  }
+
+  .danaProcedimentosControlBtn {
+    width: 46px;
+    height: 46px;
+    font-size: 30px;
+  }
+
+  .danaProcedimentosIndicators {
+    display: none;
+  }
+}
+
