@@ -102,18 +102,30 @@
 
 @media (max-width: 600px) {
   .resultadosImage {
-    height: clamp(240px, 38vw, 360px);
-    max-height: 360px;
+    height: clamp(260px, 46vw, 300px);
+    max-height: 300px;
+    object-fit: contain;
+    object-position: center top;
+   
   }
 
   .resultadosImage--last {
-    height: clamp(230px, 42vw, 330px);
-    max-height: 330px;
+    height: clamp(280px, 46vw, 300px);
+    max-height: 240px;
+    margin-top: -10px;
+    object-position: center top;
   }
 
   .resultadosNavBtn {
     width: 36px;
     height: 36px;
     font-size: 18px;
+  }
+}
+
+@media (max-width: 430px) {
+  .resultadosImage--last {
+    max-height: 235px;
+    margin-top: -20px;
   }
 }

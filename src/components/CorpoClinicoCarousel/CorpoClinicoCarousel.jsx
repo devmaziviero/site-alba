@@ -46,6 +46,7 @@ export default function CorpoClinicoCarousel({ specialists = specialistsFromAsse
   );
 
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [transitionDirection, setTransitionDirection] = useState("next");
   const [showSecondaryCard, setShowSecondaryCard] = useState(() => {
     if (typeof window === "undefined") {
       return false;
@@ -71,11 +72,13 @@ export default function CorpoClinicoCarousel({ specialists = specialistsFromAsse
 
   function showPrev() {
     if (items.length <= 1) return;
+    setTransitionDirection("prev");
     setCurrentIndex((prev) => (prev - 1 + items.length) % items.length);
   }
 
   function showNext() {
     if (items.length <= 1) return;
+    setTransitionDirection("next");
     setCurrentIndex((prev) => (prev + 1) % items.length);
   }
 
@@ -84,7 +87,7 @@ export default function CorpoClinicoCarousel({ specialists = specialistsFromAsse
   }
 
   const visibleItems = [items[currentIndex]];
-  const animationClass = currentIndex % 2 === 0 ? "corpoClinicoCardsWrap--a" : "corpoClinicoCardsWrap--b";
+  const animationClass = `corpoClinicoCardsWrap--${transitionDirection}`;
 
   if (showSecondaryCard && items.length > 1) {
     visibleItems.push(items[(currentIndex + 1) % items.length]);
@@ -103,24 +106,29 @@ export default function CorpoClinicoCarousel({ specialists = specialistsFromAsse
         </button>
       )}
 
-      <div className={`corpoClinicoCardsWrap ${animationClass}`}>
-        {visibleItems.map((item, index) => (
-          <a
-            key={`${item.name}-${index}`}
-            className={`corpoClinicoCard corpoClinicoCardLink ${index === 1 ? "corpoClinicoCard--secondary" : ""}`}
-            href={item.href || "#"}
-          >
-            <div className="corpoClinicoImageFrame">
-              <img
-                src={item.image}
-                alt={item.name}
-                className="corpoClinicoImage"
-              />
-            </div>
+      <div key={currentIndex} className={`corpoClinicoCardsWrap ${animationClass}`}>
+        {visibleItems.map((item, index) => {
+          const normalizedName = normalizeText(item.name);
+          const isLuane = normalizedName.includes("luane") || normalizedName.includes("luana");
 
-            <div className="corpoClinicoName">{item.name}</div>
-          </a>
-        ))}
+          return (
+            <a
+              key={`${item.name}-${index}`}
+              className={`corpoClinicoCard corpoClinicoCardLink ${index === 1 ? "corpoClinicoCard--secondary" : ""}`}
+              href={item.href || "#"}
+            >
+              <div className="corpoClinicoImageFrame">
+                <img
+                  src={item.image}
+                  alt={item.name}
+                  className={`corpoClinicoImage ${isLuane ? "corpoClinicoImage--luane" : ""}`}
+                />
+              </div>
+
+              <div className="corpoClinicoName">{item.name}</div>
+            </a>
+          );
+        })}
       </div>
 
       {items.length > 1 && (

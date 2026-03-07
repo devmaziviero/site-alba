@@ -453,8 +453,8 @@
   .danaProcedimentosLogo {
     width: 150px;
     left: -84px;
-    top: 50%;
-    transform: translateY(-50%);
+    top: 18px;
+    transform: none;
   }
 
   .danaProcedimentosTitle {
@@ -474,7 +474,7 @@
   }
 
   .danaFormContent {
-    padding: 0 8px 0 20px;
+    padding: 2px 30px 30px 30px;
   }
 
   .danaFormTitle {
@@ -528,7 +528,7 @@
   }
 
   .danaFormContent {
-    padding: 0 4px 0 14px;
+    padding: 1px 34px 20px 34px;
   }
 
   .danaProcedimentosTitle {
@@ -536,7 +536,7 @@
   }
 
   .danaProcedimentosLogo {
-    top: 50%;
+    top: 16px;
   }
 }
 

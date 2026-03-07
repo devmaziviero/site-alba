@@ -10,6 +10,9 @@ import danaTratamento from "../assets/dana-tratamento.svg";
 import iconOnda from "../assets/icone-tratamento-onda.png";
 import solGrande from "../assets/sol-grande.png";
 import procedimentoImg1 from "../assets/1.png";
+import procedimentoImg2 from "../assets/tratamentos-card2.png";
+import procedimentoImg3 from "../assets/tratamentos-card3.png";
+import procedimentoImg4 from "../assets/tratamentos-card4.png";
 import cabeloDanaPage from "../assets/cabelo-dana-page.png";
 import FormCarousel from "../components/FormCarousel/FormCarousel";
 import DanaProcedimentosCarousel from "../components/DanaProcedimentosCarousel/DanaProcedimentosCarousel";
@@ -212,32 +215,62 @@ export default function Danae() {
                             title: "Transplante capilar",
                             subtitle: "A solução definitiva para a calvície, unindo ciência e arte.",
                             description:
-                                "O transplante capilar é uma técnica cirúrgica minimamente invasiva (FUE) que redistribui folículos pilosos saudáveis de áreas doadoras para regiões calvas ou com rarefação. É indicado para homens e mulheres com alopecia androgenética, para quem deseja reduzir a linha frontal ou recuperar densidade capilar. Entre os principais benefícios estão o resultado definitivo, com fios que não caem por ação genética, a naturalidade do resultado e a recuperação da autoestima, promovendo rejuvenescimento e mais confiança pessoal e profissional.",
+                                "O transplante capilar redistribui folículos saudáveis para áreas com falhas, devolvendo densidade e contorno de forma natural. É um procedimento seguro, com resultado duradouro e ganho real de autoestima.",
                             href: "/contato",
                             buttonText: "Conhecer →",
                             cardBackground: "#506C60",
+                            imagePosition: "50% 30%",
                         },
                         {
                             id: "transplante-capilar-2",
-                            image: procedimentoImg1,
-                            title: "Transplante capilar premium",
-                            subtitle: "A solução definitiva para a calvície, unindo ciência e arte.",
+                            image: procedimentoImg2,
+                            title: "Transplante de Barba",
+                            subtitle: "MASCULINIDADE E CONTORNOS DEFINIDOS PARA UM ROSTO MARCANTE.",
                             description:
-                                "O transplante capilar é uma técnica cirúrgica minimamente invasiva (FUE) que redistribui folículos pilosos saudáveis de áreas doadoras para regiões calvas ou com rarefação. É indicado para homens e mulheres com alopecia androgenética, para quem deseja reduzir a linha frontal ou recuperar densidade capilar. Entre os principais benefícios estão o resultado definitivo, com fios que não caem por ação genética, a naturalidade do resultado e a recuperação da autoestima, promovendo rejuvenescimento e mais confiança pessoal e profissional.",
+                                "O transplante de barba utiliza folículos do próprio paciente para preencher falhas e desenhar um contorno mais harmonioso. O resultado é natural, duradouro e fortalece a presença facial com mais confiança.",
                             href: "/contato",
                             buttonText: "Conhecer →",
-                            cardBackground: "#173425",
+                            cardBackground: "#C09C5D",
+                            titleColor: "#6A5631",
+                            subtitleColor: "#6A5631",
+                            descriptionColor: "rgba(255, 255, 255, 0.9)",
+                            buttonBorderColor: "#7C6640",
+                            buttonTextColor: "#FFF5E1",
+                            imagePosition: "50% 52%",
                         },
                         {
                             id: "transplante-capilar-3",
-                            image: procedimentoImg1,
-                            title: "Transplante capilar personalizado",
-                            subtitle: "A solução definitiva para a calvície, unindo ciência e arte.",
+                            image: procedimentoImg3,
+                            title: "Transplante de sobrancelha",
+                            subtitle: "A SUTILEZA QUE TRANSFORMA E EMOLDURA O OLHAR.",
                             description:
-                                "O transplante capilar é uma técnica cirúrgica minimamente invasiva (FUE) que redistribui folículos pilosos saudáveis de áreas doadoras para regiões calvas ou com rarefação. É indicado para homens e mulheres com alopecia androgenética, para quem deseja reduzir a linha frontal ou recuperar densidade capilar. Entre os principais benefícios estão o resultado definitivo, com fios que não caem por ação genética, a naturalidade do resultado e a recuperação da autoestima, promovendo rejuvenescimento e mais confiança pessoal e profissional.",
+                                "O transplante de sobrancelha reposiciona fios finos do couro cabeludo para corrigir falhas e reconstruir o desenho com naturalidade. O resultado é delicado, tridimensional e valoriza a expressão do rosto com mais harmonia.",
                             href: "/contato",
                             buttonText: "Conhecer →",
-                            cardBackground: "#674A16",
+                            cardBackground: "linear-gradient(135deg, #0F4A31 0%, #173425 100%)",
+                            titleColor: "#C09C5D",
+                            subtitleColor: "#C09C5D",
+                            descriptionColor: "rgba(255, 255, 255, 0.82)",
+                            buttonBorderColor: "#C09C5D",
+                            buttonTextColor: "#F1E5CF",
+                            imagePosition: "50% 46%",
+                        },
+                        {
+                            id: "transplante-capilar-4",
+                            image: procedimentoImg4,
+                            title: "Terapia Capilar Avançada",
+                            subtitle: "A CIÊNCIA A SERVIÇO DA SAÚDE E DA LONGEVIDADE DOS FIOS.",
+                            description:
+                                "A terapia capilar avançada combina protocolos clínicos não invasivos para controlar a queda, fortalecer a raiz e recuperar a saúde do couro cabeludo. É indicada para fios enfraquecidos, afinamento e preparação pré ou pós-transplante, com resultados progressivos, naturais e duradouros.",
+                            href: "/contato",
+                            buttonText: "Conhecer →",
+                            cardBackground: "#D1BB90",
+                            titleColor: "#6A4F26",
+                            subtitleColor: "#6A4F26",
+                            descriptionColor: "#6A4F26",
+                            buttonBorderColor: "#8B6A3A",
+                            buttonTextColor: "#6A4F26",
+                            imagePosition: "56% 40%",
                         },
                     ]}
                 />

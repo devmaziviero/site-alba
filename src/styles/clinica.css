@@ -176,6 +176,7 @@
 
   .clinicaIntroTitle {
     width: 100%;
+    margin-top: 10px;
     font-size: clamp(40px, 11vw, 52px);
     line-height: 1.04;
   }
@@ -194,7 +195,7 @@
   }
 
   .clinicaCorpoSection {
-    min-height: 700px;
+    min-height: 0;
   }
 
   .clinicaCorpoHeader {
@@ -216,7 +217,7 @@
 @media (max-width: 430px) {
   .clinicaSunImg {
     width: 116px;
-    margin-top: -104px;
+    margin-top: -60px;
     margin-left: 20px;
   }
 

@@ -10,7 +10,11 @@ export default function DanaProcedimentosCarousel({ items = [] }) {
         href: "#",
         cardBackground: "#506C60",
         titleColor: "#d7c39e",
+        subtitleColor: "#d7c39e",
+        descriptionColor: "rgba(255, 255, 255, 0.72)",
         buttonBorderColor: "rgba(192, 156, 93, 0.9)",
+        buttonTextColor: "#ffffff",
+        imagePosition: "50% 23%",
         ...item,
       })),
     [items]
@@ -90,15 +94,19 @@ export default function DanaProcedimentosCarousel({ items = [] }) {
                 </h3>
 
                 {currentItem.subtitle && (
-                  <p className="danaProcedimentosSubtitle">{currentItem.subtitle}</p>
+                  <p className="danaProcedimentosSubtitle" style={{ color: currentItem.subtitleColor }}>
+                    {currentItem.subtitle}
+                  </p>
                 )}
 
-                <p className="danaProcedimentosDescription">{currentItem.description}</p>
+                <p className="danaProcedimentosDescription" style={{ color: currentItem.descriptionColor }}>
+                  {currentItem.description}
+                </p>
 
                 <a
                   className="danaProcedimentosBtn"
                   href={currentItem.href}
-                  style={{ borderColor: currentItem.buttonBorderColor }}
+                  style={{ borderColor: currentItem.buttonBorderColor, color: currentItem.buttonTextColor }}
                 >
                   {currentItem.buttonText}
                 </a>
@@ -109,6 +117,7 @@ export default function DanaProcedimentosCarousel({ items = [] }) {
               src={currentItem.image}
               alt={currentItem.title}
               className="danaProcedimentosImage"
+              style={{ objectPosition: currentItem.imagePosition }}
             />
           </article>
 
@@ -127,15 +136,19 @@ export default function DanaProcedimentosCarousel({ items = [] }) {
                   </h3>
 
                   {nextItem.subtitle && (
-                    <p className="danaProcedimentosSubtitle">{nextItem.subtitle}</p>
+                    <p className="danaProcedimentosSubtitle" style={{ color: nextItem.subtitleColor }}>
+                      {nextItem.subtitle}
+                    </p>
                   )}
 
-                  <p className="danaProcedimentosDescription">{nextItem.description}</p>
+                  <p className="danaProcedimentosDescription" style={{ color: nextItem.descriptionColor }}>
+                    {nextItem.description}
+                  </p>
 
                   <a
                     className="danaProcedimentosBtn"
                     href={nextItem.href}
-                    style={{ borderColor: nextItem.buttonBorderColor }}
+                    style={{ borderColor: nextItem.buttonBorderColor, color: nextItem.buttonTextColor }}
                   >
                     {nextItem.buttonText}
                   </a>

@@ -185,7 +185,7 @@
 
 @media (max-width: 560px) {
   .formCarouselItem {
-    padding: 0 28px;
+    padding: 0 58px;
   }
 
   .formCard {
@@ -223,7 +223,7 @@
 
 @media (max-width: 430px) {
   .formCarouselItem {
-    padding: 0 20px;
+    padding: 0 44px;
   }
 
   .formQuestion {
@@ -235,7 +235,7 @@
   }
 
   .formNav {
-    padding: 0 4px;
+    padding: 0 2px;
   }
 
   .formNav button {

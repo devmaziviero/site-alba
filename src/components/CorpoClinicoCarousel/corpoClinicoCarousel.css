@@ -13,7 +13,14 @@
   width: 100%;
   display: flex;
   justify-content: center;
-  animation: corpoClinicoFadeSlide 260ms ease;
+}
+
+.corpoClinicoCardsWrap--next {
+  animation: corpoClinicoSlideInNext 340ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.corpoClinicoCardsWrap--prev {
+  animation: corpoClinicoSlideInPrev 340ms cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
 .corpoClinicoCard {
@@ -30,10 +37,21 @@
   text-decoration: none;
 }
 
+.corpoClinicoImageFrame {
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.corpoClinicoCardsWrap--next .corpoClinicoImage,
+.corpoClinicoCardsWrap--prev .corpoClinicoImage {
+  animation: corpoClinicoImageReveal 420ms ease-out;
+}
+
 .corpoClinicoImage {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
+  object-position: center center;
   border-radius: 22px;
   display: block;
   box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
@@ -91,8 +109,46 @@
   }
 }
 
+@keyframes corpoClinicoSlideInNext {
+  from {
+    opacity: 0.72;
+    transform: translateX(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes corpoClinicoSlideInPrev {
+  from {
+    opacity: 0.72;
+    transform: translateX(-22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes corpoClinicoImageReveal {
+  from {
+    opacity: 0.84;
+    transform: scale(1.025);
+    filter: saturate(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+    filter: saturate(1);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .corpoClinicoCardsWrap {
+  .corpoClinicoCardsWrap--next,
+  .corpoClinicoCardsWrap--prev,
+  .corpoClinicoCardsWrap--next .corpoClinicoImage,
+  .corpoClinicoCardsWrap--prev .corpoClinicoImage {
     animation: none;
   }
 }
@@ -130,6 +186,10 @@
     border-radius: 16px;
   }
 
+  .corpoClinicoImage--luane {
+    object-position: center 28%;
+  }
+
   .corpoClinicoName {
     margin-top: 16px;
     margin-bottom: 24px;
@@ -159,6 +219,10 @@
 
   .corpoClinicoImage {
     height: 360px;
+  }
+
+  .corpoClinicoImage--luane {
+    object-position: center 28%;
   }
 
   .corpoClinicoName {

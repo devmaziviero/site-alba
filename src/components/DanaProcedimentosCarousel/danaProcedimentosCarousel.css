@@ -184,9 +184,9 @@
 
   .danaProcedimentosImage {
     order: 1;
-    width: 100%;
+    width: 110%;
     height: clamp(240px, 72vw, 360px);
-    margin-left: 0;
+    
   }
 
   .danaProcedimentosBody {

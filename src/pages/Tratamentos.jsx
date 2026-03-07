@@ -6,7 +6,7 @@ import Button from "../components/Button/Button";
 
 import headImg from "../assets/tratamentos-head.png";
 import headImg2 from "../assets/card-home2.jpg";
-
+import headImg3 from "../assets/img-card3-home.jpg";
 import card1 from "../assets/tratamento-card1.jpg";
 import card2 from "../assets/tratamento-card2.jpg";
 import card3 from "../assets/tratamento-card3.jpg";
@@ -26,6 +26,7 @@ import Footer from "../components/Footer/Footer";
 import { useState } from "react";
 import MenuOverlay from "../components/MenuOverlay/MenuOverlay";
 
+
 const tratamentosItems = [
     {
         id: "capilares",
@@ -34,6 +35,7 @@ const tratamentosItems = [
         text: "Nossos tratamentos capilares são feitos com saúde, bem-estar e tecnologia de ponta.",
         href: "#",
         buttonText: "Conhecer →",
+        cardBackground: "linear-gradient(135deg, rgba(33, 71, 51, 1) 0%, rgba(22, 53, 37, 1) 100%)",
     },
     {
         id: "estetica",
@@ -46,11 +48,12 @@ const tratamentosItems = [
     },
     {
         id: "esteticads",
-        image: headImg,
-        title: "Estética\nAvançada",
-        text: "Protocolos com foco em resultados naturais, conforto e segurança.",
+        image: headImg3,
+        title: "Estética\n& Beleza",
+        text: "Onde sua auto estima é tratada com excelência e personalização.",
         href: "#",
         buttonText: "Conhecer →",
+        cardBackground: "linear-gradient(135deg, rgba(115, 140, 129, 1) 0%, rgba(31, 38, 35, 1) 100%)",
     },
 ];
 
