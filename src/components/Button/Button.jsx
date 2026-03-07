@@ -1,6 +1,6 @@
 import "./button.css";
 
-export default function Button({ children, href = "#", onClick, className = "" }) {
+export default function Button({ children, href = "/contato", onClick, className = "" }) {
   // Se vier onClick, vira button; se não, vira link
   if (onClick) {
     return (

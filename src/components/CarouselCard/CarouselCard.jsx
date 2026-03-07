@@ -5,7 +5,7 @@ export default function CarouselCard({
     title,
     text,
     buttonText = "Conhecer →",
-    href = "#",
+    href = "/contato",
     cardBackground,
 }) {
     const cleanTitle = String(title || "").replace(/\s+/g, " ").trim();

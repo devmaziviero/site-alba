@@ -67,7 +67,7 @@ export default function Contato() {
                                 <source media="(min-width: 1786px)" srcSet={titleContactDesktop} />
                                 <img
                                     src={titleContact}
-                                    alt="Deixe seus dados e entraremos em contato"
+                                    alt="Preencha com seus dados e entre em contato !"
                                     className="contatoTitleSvg"
                                 />
                             </picture>

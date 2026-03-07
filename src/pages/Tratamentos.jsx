@@ -33,7 +33,7 @@ const tratamentosItems = [
         image: headImg,
         title: "Tratamentos\nCapilares",
         text: "Nossos tratamentos capilares são feitos com saúde, bem-estar e tecnologia de ponta.",
-        href: "#",
+        href: "/contato",
         buttonText: "Conhecer →",
         cardBackground: "linear-gradient(135deg, rgba(33, 71, 51, 1) 0%, rgba(22, 53, 37, 1) 100%)",
     },
@@ -42,7 +42,7 @@ const tratamentosItems = [
         image: headImg2,
         title: "Nutrição",
         text: "Cuidamos do seu corpo e sua alimentação de forma personalizada.",
-        href: "#",
+        href: "/contato",
         buttonText: "Conhecer →",
         cardBackground: "linear-gradient(135deg, #C09C5D 0%, #907A53 100%)",
     },
@@ -51,7 +51,7 @@ const tratamentosItems = [
         image: headImg3,
         title: "Estética\n& Beleza",
         text: "Onde sua auto estima é tratada com excelência e personalização.",
-        href: "#",
+        href: "/contato",
         buttonText: "Conhecer →",
         cardBackground: "linear-gradient(135deg, rgba(115, 140, 129, 1) 0%, rgba(31, 38, 35, 1) 100%)",
     },
@@ -225,7 +225,7 @@ export default function Tratamentos() {
                             CORPO CLÍNICO
                         </h2>
                     </div>
-                    <a className="corpoClinicoBtn" href="#clinica">
+                    <a className="corpoClinicoBtn" href="/clinica#corpo-clinico">
                         Conheça nosso corpo clínico
                         <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ marginLeft: 2 }}>
                             <path d="M14.875 16.625L13.6281 15.4L17.6531 11.375H3.5V9.625H17.6531L13.65 5.6L14.875 4.375L21 10.5L14.875 16.625Z" fill="#ffffff" />

@@ -7,7 +7,7 @@ export default function DanaProcedimentosCarousel({ items = [] }) {
       items.filter((item) => item?.image && item?.title && item?.description).map((item) => ({
         buttonText: "Conhecer →",
         subtitle: "",
-        href: "#",
+        href: "/contato",
         cardBackground: "#506C60",
         titleColor: "#d7c39e",
         subtitleColor: "#d7c39e",
