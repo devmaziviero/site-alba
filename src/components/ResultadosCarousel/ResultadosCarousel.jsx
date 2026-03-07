@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import "./resultadosCarousel.css";
 
 const PAGE_SIZE = 2;
@@ -9,6 +9,8 @@ function extractOrderFromPath(path) {
 }
 
 export default function ResultadosCarousel() {
+  const touchStartRef = useRef({ x: 0, y: 0 });
+  const SWIPE_THRESHOLD = 48;
   const imageModules = import.meta.glob("../../assets/carrosel-luane/*.{png,jpg,jpeg,webp,svg}", {
     eager: true,
     import: "default",
@@ -58,11 +60,38 @@ export default function ResultadosCarousel() {
     setPage((prev) => Math.min(totalPages - 1, prev + 1));
   };
 
+  const handleTouchStart = (event) => {
+    const touch = event.touches?.[0];
+    if (!touch) return;
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  };
+
+  const handleTouchEnd = (event) => {
+    const touch = event.changedTouches?.[0];
+    if (!touch || totalPages <= 1) return;
+
+    const deltaX = touch.clientX - touchStartRef.current.x;
+    const deltaY = touch.clientY - touchStartRef.current.y;
+
+    if (Math.abs(deltaX) < SWIPE_THRESHOLD || Math.abs(deltaX) < Math.abs(deltaY)) {
+      return;
+    }
+
+    if (deltaX < 0) {
+      handleNext();
+      return;
+    }
+
+    handlePrev();
+  };
+
   return (
     <div className="resultadosCarousel">
       <div
         key={`resultados-page-${page}`}
         className={`resultadosCarouselGrid resultadosCarouselGrid--${transitionDirection}`}
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
       >
         {visibleImages.map((image) => (
           <img

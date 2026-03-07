@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import "./danaProcedimentosCarousel.css";
 
 export default function DanaProcedimentosCarousel({ items = [] }) {
@@ -22,6 +22,8 @@ export default function DanaProcedimentosCarousel({ items = [] }) {
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [transitionDirection, setTransitionDirection] = useState("next");
+  const touchStartRef = useRef({ x: 0, y: 0 });
+  const SWIPE_THRESHOLD = 48;
   const [showSecondaryCard, setShowSecondaryCard] = useState(() => {
     if (typeof window === "undefined") {
       return false;
@@ -73,12 +75,39 @@ export default function DanaProcedimentosCarousel({ items = [] }) {
     setCurrentIndex(index);
   }
 
+  function handleTouchStart(event) {
+    const touch = event.touches?.[0];
+    if (!touch) return;
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  }
+
+  function handleTouchEnd(event) {
+    const touch = event.changedTouches?.[0];
+    if (!touch || normalizedItems.length <= 1) return;
+
+    const deltaX = touch.clientX - touchStartRef.current.x;
+    const deltaY = touch.clientY - touchStartRef.current.y;
+
+    if (Math.abs(deltaX) < SWIPE_THRESHOLD || Math.abs(deltaX) < Math.abs(deltaY)) {
+      return;
+    }
+
+    if (deltaX < 0) {
+      goNext();
+      return;
+    }
+
+    goPrev();
+  }
+
   return (
     <section className="danaProcedimentosSection">
       <div className="danaProcedimentosViewport">
         <div
           key={currentIndex}
           className={`danaProcedimentosCardsWrap danaProcedimentosCardsWrap--${transitionDirection}`}
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleTouchEnd}
         >
           <article className="danaProcedimentosCard">
             <div

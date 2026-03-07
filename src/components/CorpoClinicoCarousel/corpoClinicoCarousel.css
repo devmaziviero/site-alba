@@ -168,11 +168,11 @@
 @media (max-width: 560px) {
   .corpoClinicoCarousel {
     margin-top: 22px;
-    padding: 0 22px;
+    padding: 0 28px;
   }
 
   .corpoClinicoCard {
-    max-width: none;
+    max-width: min(440px, calc(100vw - 96px));
   }
 
   .corpoClinicoCardLink {
@@ -204,21 +204,25 @@
   }
 
   .corpoClinicoNav--left {
-    left: 2px;
+    left: 8px;
   }
 
   .corpoClinicoNav--right {
-    right: 2px;
+    right: 8px;
   }
 }
 
 @media (max-width: 430px) {
   .corpoClinicoCarousel {
-    padding: 0 16px;
+    padding: 0 22px;
   }
 
   .corpoClinicoImage {
     height: 360px;
+  }
+
+  .corpoClinicoCard {
+    max-width: min(420px, calc(100vw - 84px));
   }
 
   .corpoClinicoImage--luane {

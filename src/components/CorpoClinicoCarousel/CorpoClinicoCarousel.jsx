@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import "./corpoClinicoCarousel.css";
 
 const imageModules = import.meta.glob("../../assets/carrosel-clinica/*.{png,jpg,jpeg,webp,avif}", {
@@ -47,6 +47,8 @@ export default function CorpoClinicoCarousel({ specialists = specialistsFromAsse
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [transitionDirection, setTransitionDirection] = useState("next");
+  const touchStartRef = useRef({ x: 0, y: 0 });
+  const SWIPE_THRESHOLD = 48;
   const [showSecondaryCard, setShowSecondaryCard] = useState(() => {
     if (typeof window === "undefined") {
       return false;
@@ -82,6 +84,31 @@ export default function CorpoClinicoCarousel({ specialists = specialistsFromAsse
     setCurrentIndex((prev) => (prev + 1) % items.length);
   }
 
+  function handleTouchStart(event) {
+    const touch = event.touches?.[0];
+    if (!touch) return;
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  }
+
+  function handleTouchEnd(event) {
+    const touch = event.changedTouches?.[0];
+    if (!touch || items.length <= 1) return;
+
+    const deltaX = touch.clientX - touchStartRef.current.x;
+    const deltaY = touch.clientY - touchStartRef.current.y;
+
+    if (Math.abs(deltaX) < SWIPE_THRESHOLD || Math.abs(deltaX) < Math.abs(deltaY)) {
+      return;
+    }
+
+    if (deltaX < 0) {
+      showNext();
+      return;
+    }
+
+    showPrev();
+  }
+
   if (!items.length) {
     return null;
   }
@@ -106,7 +133,12 @@ export default function CorpoClinicoCarousel({ specialists = specialistsFromAsse
         </button>
       )}
 
-      <div key={currentIndex} className={`corpoClinicoCardsWrap ${animationClass}`}>
+      <div
+        key={currentIndex}
+        className={`corpoClinicoCardsWrap ${animationClass}`}
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+      >
         {visibleItems.map((item, index) => {
           const normalizedName = normalizeText(item.name);
           const isLuane = normalizedName.includes("luane") || normalizedName.includes("luana");
