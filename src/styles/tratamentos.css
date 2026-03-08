@@ -902,6 +902,7 @@
     width: 82px;
     display: block;
     transform: translateY(18px);
+    margin-top: 45px;
   }
 
   .corpoClinicoTitle {
