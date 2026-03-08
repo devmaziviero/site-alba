@@ -25,6 +25,7 @@ import iconOnda from "../assets/icone-tratamento-onda.png";
 import Footer from "../components/Footer/Footer";
 import { useState } from "react";
 import MenuOverlay from "../components/MenuOverlay/MenuOverlay";
+import cardNutri from "../assets/WhatsApp Image 2026-03-08 at 18.10.23.jpeg";
 
 
 const tratamentosItems = [
@@ -39,7 +40,7 @@ const tratamentosItems = [
     },
     {
         id: "estetica",
-        image: headImg2,
+        image: cardNutri,
         title: "Nutrição",
         text: "Cuidamos do seu corpo e sua alimentação de forma personalizada.",
         href: "/contato",
