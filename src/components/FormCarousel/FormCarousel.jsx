@@ -35,7 +35,7 @@ export default function FormCarousel({ questions = [] }) {
   Aguardo retorno para agendar uma consulta.`;
     const normalizedMessage = message.normalize("NFC");
 
-    const phone = "47992077186";
+    const phone = "5547996155200";
     const url = `https://wa.me/${phone}?text=${encodeURIComponent(normalizedMessage)}`;
     window.open(url, "_blank", "noopener,noreferrer");
   }

@@ -1082,8 +1082,8 @@
     --dana-queda-image-half: 230px;
     --dana-queda-green-width: clamp(760px, 70vw, 1400px);
     width: 100%;
-    padding: 58px 44px 50px 90px;
-    min-height: calc(var(--dana-queda-image-size) + 108px);
+    padding: 58px 44px 126px 90px;
+    min-height: 660px;
   }
 
   .danaQuedaDesktopInner::before {
@@ -1103,6 +1103,8 @@
   .danaQuedaDesktopImage {
     width: var(--dana-queda-image-size);
     height: var(--dana-queda-image-size);
+    top: 58px;
+    transform: none;
   }
 
   .danaeHero {

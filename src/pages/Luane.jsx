@@ -367,10 +367,22 @@ export default function Luane() {
                 <span className="luaneInstagramFollowLabel">ACOMPANHE</span>
 
                 <div className="luaneInstagramSocials" aria-label="Redes sociais">
-                  <a href="#" aria-label="Instagram" className="luaneInstagramSocialBtn">
+                  <a
+                    href="https://www.instagram.com/clinicaalba_/"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="Instagram"
+                    className="luaneInstagramSocialBtn"
+                  >
                     <img src={insta} alt="" />
                   </a>
-                  <a href="#" aria-label="WhatsApp" className="luaneInstagramSocialBtn">
+                  <a
+                    href="https://wa.me/5547996155200"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="WhatsApp"
+                    className="luaneInstagramSocialBtn"
+                  >
                     <img src={wpp} alt="" />
                   </a>
                 </div>

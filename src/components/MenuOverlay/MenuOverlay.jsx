@@ -59,7 +59,7 @@ export default function MenuOverlay({ onClose, active }) {
                         <span className="menuLabel">ACOMPANHE</span>
                         <div className="socialIcons">
                             <a href="https://www.instagram.com/clinicaalba_/" aria-label="Instagram"><img src={insta} alt="Instagram" /></a>
-                            <a href="#" aria-label="WhatsApp"><img src={wpp} alt="WhatsApp" /></a>
+                            <a href="https://wa.me/5547996155200" target="_blank" rel="noreferrer" aria-label="WhatsApp"><img src={wpp} alt="WhatsApp" /></a>
                         </div>
                     </div>
                 </footer>

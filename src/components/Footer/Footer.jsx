@@ -4,7 +4,6 @@ import { Link } from "react-router-dom";
 import logo from "../../assets/logo.png";
 import insta from "../../assets/insta.png";
 import wpp from "../../assets/wpp.png";
-import email from "../../assets/email.png";
 
 export default function Footer({ active = "home" }) {
   return (
@@ -59,14 +58,23 @@ export default function Footer({ active = "home" }) {
 
             {/* Ícones */}
             <div className="footerIcons">
-                <a href="#" aria-label="Instagram" className="footerIconBtn">
+                <a
+                  href="https://www.instagram.com/clinicaalba_/"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Instagram"
+                  className="footerIconBtn"
+                >
                 <img src={insta} alt="" />
                 </a>
-                <a href="#" aria-label="WhatsApp" className="footerIconBtn">
+                <a
+                  href="https://wa.me/5547996155200"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="WhatsApp"
+                  className="footerIconBtn"
+                >
                 <img src={wpp} alt="" />
-                </a>
-                <a href="mailto:contato@clinicaalba.com" aria-label="E-mail" className="footerIconBtnEmail">
-                <img src={email} alt="" />
                 </a>
             </div>
 

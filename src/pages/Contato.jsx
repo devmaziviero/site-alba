@@ -26,7 +26,7 @@ export default function Contato() {
 
     const handleSubmit = (event) => {
         event.preventDefault();
-        const phone = "5547992077186";
+        const phone = "5547996155200";
         const message = [
             "Ola, doutora!",
             "Sou paciente e gostaria de entrar em contato.",
