@@ -363,7 +363,7 @@
     max-width: 100%;
     font-size: clamp(18px, 4.8vw, 21px);
     line-height: 1.42;
-    text-align: left;
+    text-align: center;
   }
 
   .luanePhotoSection {

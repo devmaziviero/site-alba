@@ -115,18 +115,20 @@ export default function DanaProcedimentosCarousel({ items = [] }) {
               style={{ background: currentItem.cardBackground }}
             >
               <div className="danaProcedimentosContent">
-                <h3
-                  className="danaProcedimentosCardTitle"
-                  style={{ color: currentItem.titleColor }}
-                >
-                  {currentItem.title}
-                </h3>
 
-                {currentItem.subtitle && (
-                  <p className="danaProcedimentosSubtitle" style={{ color: currentItem.subtitleColor }}>
-                    {currentItem.subtitle}
-                  </p>
-                )}
+                <div className="danaProcedimentosTitlePillWrap">
+                  <h3
+                    className="danaProcedimentosCardTitle"
+                    style={{ color: currentItem.titleColor }}
+                  >
+                    {currentItem.title}
+                  </h3>
+                  {currentItem.subtitle && (
+                    <p className="danaProcedimentosSubtitle" style={{ color: currentItem.subtitleColor }}>
+                      {currentItem.subtitle}
+                    </p>
+                  )}
+                </div>
 
                 <p className="danaProcedimentosDescription" style={{ color: currentItem.descriptionColor }}>
                   {currentItem.description}

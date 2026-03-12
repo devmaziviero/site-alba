@@ -1,3 +1,68 @@
+@media (max-width: 560px) {
+  .danaProcedimentosTitlePillWrap .danaProcedimentosCardTitle {
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .danaProcedimentosTitlePillWrap .danaProcedimentosSubtitle {
+    color: #e7e3d0 !important;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 0;
+    letter-spacing: 0.02em;
+    font-size: 13px;
+  }
+}
+/* Pill visual para título e subtítulo em todas as resoluções */
+.danaProcedimentosTitlePillWrap {
+  background: rgba(255,255,255,0.18);
+  border-radius: 32px;
+  padding: 14px 28px 12px 28px;
+  margin-bottom: 12px;
+  display: inline-block;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  backdrop-filter: blur(2px);
+  max-width: 100%;
+}
+.danaProcedimentosTitlePillWrap .danaProcedimentosCardTitle,
+.danaProcedimentosTitlePillWrap .danaProcedimentosSubtitle {
+  text-align: center;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Ajustes de destaque para título e subtítulo em todas as resoluções */
+.danaProcedimentosTitlePillWrap .danaProcedimentosCardTitle {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.danaProcedimentosTitlePillWrap .danaProcedimentosSubtitle {
+  color: #e7e3d0 !important;
+  font-weight: 400;
+  margin-top: 0;
+  margin-bottom: 0;
+  letter-spacing: 0.02em;
+  font-size: 15px;
+}
+
+/* Padding maior para o container de texto em todas as resoluções */
+.danaProcedimentosBody {
+  padding-top: 38px !important;
+  padding-bottom: 34px !important;
+}
+
+@media (max-width: 560px) {
+  .danaProcedimentosBody {
+    padding-top: 38px !important;
+    padding-bottom: 34px !important;
+  }
+}
+
+@media (max-width: 430px) {
+  .danaProcedimentosBody {
+    padding-top: 38px !important;
+    padding-bottom: 34px !important;
+  }
+}
 .danaProcedimentosSection {
   position: relative;
   overflow: hidden;
@@ -191,49 +256,52 @@
 
   .danaProcedimentosBody {
     order: 2;
-    padding: 28px 16px 24px;
+    padding: 32px 8px 28px;
   }
 
   .danaProcedimentosCardTitle {
-    font-size: clamp(24px, 7.2vw, 30px);
-    line-height: 1.14;
+   font-size: clamp(20px, 6vw, 24px);
+   line-height: 1.08;
+   margin-top: 0;
+   margin-bottom: 4px;
   }
 
   .danaProcedimentosSubtitle {
-    margin-top: 14px;
-    font-size: 17px;
-    line-height: 1.32;
+   margin-top: 6px;
+   font-size: 14px;
+   line-height: 1.18;
   }
 
   .danaProcedimentosDescription {
-    margin-top: 30px;
-    font-size: clamp(16px, 4.8vw, 20px);
-    line-height: 1.48;
+   margin-top: 12px;
+   font-size: clamp(13px, 4vw, 16px);
+   line-height: 1.28;
+  /* Removido o clamp para mostrar o texto completo */
   }
 
   .danaProcedimentosBtn {
-    margin-top: 30px;
-    height: 40px;
-    font-size: 18px;
+   margin-top: 16px;
+   height: 36px;
+   font-size: 15px;
   }
 }
 
 @media (max-width: 430px) {
   .danaProcedimentosBody {
-    padding: 24px 12px 20px;
+   padding: 10px 4px 10px;
   }
 
   .danaProcedimentosCardTitle {
-    font-size: clamp(22px, 6.8vw, 27px);
+   font-size: clamp(18px, 5vw, 22px);
   }
 
   .danaProcedimentosSubtitle {
-    margin-top: 12px;
-    font-size: 15px;
+   margin-top: 4px;
+   font-size: 12px;
   }
 
   .danaProcedimentosDescription {
-    margin-top: 24px;
+   margin-top: 8px;
   }
 }
 
