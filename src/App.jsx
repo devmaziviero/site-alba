@@ -82,6 +82,13 @@ export default function App() {
     <BrowserRouter>
       <HashScrollHandler />
       <ScrollRevealImagesHandler />
+      <div className="zoom-warning">
+        <p>
+          <span>
+            Para uma melhor experiência visual, recomendamos usar 80% de zoom no navegador.
+          </span>
+        </p>
+      </div>
       <Routes>
         <Route path="/" element={<Tratamentos />} />
         <Route path="/danae" element={<Danae />} />

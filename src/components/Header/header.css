@@ -130,12 +130,12 @@
   }
 }
 
-@media (min-width: 1786px) {
+@media (min-width: 1386px) {
   .header {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
-    padding: 38px 56px;
+    padding: 58px 56px;
     height: auto;
   }
 

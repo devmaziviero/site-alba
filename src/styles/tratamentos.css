@@ -215,7 +215,7 @@
   }
 }
 
-@media (min-width: 1786px) {
+@media (min-width: 1386px) {
   .tratamentosContent {
     margin-top: -150px;
     padding: 24px 28px 44px;
@@ -511,7 +511,7 @@
   opacity: 0.95;
 }
 
-@media (min-width: 1786px) {
+@media (min-width: 1386px) {
   .tratamentosWaveSection {
     min-height: 1080px;
     margin-top: 34px;
@@ -777,7 +777,7 @@
   opacity: 0.95;
 }
 
-@media (min-width: 1786px) {
+@media (min-width: 1386px) {
   .experienceSection {
     background: #ffffff;
     padding: 72px 24px;

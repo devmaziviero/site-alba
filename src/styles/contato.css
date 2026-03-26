@@ -215,7 +215,8 @@
   }
 
   .contatoPage .header {
-    padding: 24px 56px;
+    padding: 70px 56px 24px;
+    top: 0;
   }
 
   .contatoContent {
